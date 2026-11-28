@@ -1,8 +1,8 @@
 # TorFilter
 ## Last seen within 72 hours
 ## Count : 2255
-## Generated: 1795892406
-## Generated Unixtime: 2026-11-28T19:00:06.186Z
+## Generated: 1795896007
+## Generated Unixtime: 2026-11-28T20:00:07.143Z
 ## Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours
 ## Use at your own risk
 ## This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
