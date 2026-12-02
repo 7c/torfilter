@@ -4,7 +4,7 @@ Last seen within 24 hours
 
 Count : 2245
 
-Generated: 2026-12-02T06:00:07.500Z
+Generated: 2026-12-02T07:00:06.775Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 24 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -33,10 +33,10 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 94.16.115.121 | 4 | 1725235399 | 1796148291 | EU | DE | Nuremberg | 197540 | tor-exit.okade.pro |
 | 94.156.152.8 | 4 | 1759658634 | 1796148291 | EU | BG |  | 8100 |  |
 | 94.156.152.2 | 4 | 1792173718 | 1796148291 | EU | BG |  | 8100 |  |
-| 93.99.104.40 | 4 | 1725152598 | 1796148291 | EU | CZ | Uherský Ostroh | 16019 | 40.104.99.93.finalhosting.cz |
-| 93.99.104.194 | 4 | 1698437961 | 1796148291 | EU | CZ | Uherský Ostroh | 16019 | zarni.haribaned.com |
-| 93.99.104.18 | 4 | 1698437961 | 1796148291 | EU | CZ | Uherský Ostroh | 16019 | 18.104.99.93.finalhosting.cz |
-| 93.99.104.128 | 4 | 1698437971 | 1796148291 | EU | CZ | Uherský Ostroh | 16019 | 128.104.99.93.finalhosting.cz |
+| 93.99.104.40 | 4 | 1725152598 | 1796148291 | EU | CZ | Kunovice | 16019 | 40.104.99.93.finalhosting.cz |
+| 93.99.104.194 | 4 | 1698437961 | 1796148291 | EU | CZ | Kunovice | 16019 | zarni.haribaned.com |
+| 93.99.104.18 | 4 | 1698437961 | 1796148291 | EU | CZ | Kunovice | 16019 | 18.104.99.93.finalhosting.cz |
+| 93.99.104.128 | 4 | 1698437971 | 1796148291 | EU | CZ | Kunovice | 16019 | 128.104.99.93.finalhosting.cz |
 | 93.95.227.37 | 4 | 1740013526 | 1796148291 | EU | IS |  | 44925 | vps-93-95-227-37.1984.is |
 | 93.127.143.163 | 4 | 1795025580 | 1796148290 | NA | US | Kansas City | 62336 |  |
 | 93.123.12.112 | 4 | 1698437987 | 1796148290 | EU | BG |  | 34224 |  |
@@ -88,7 +88,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 82.221.128.191 | 4 | 1698437986 | 1796148287 | EU | IS |  | 50613 |  |
 | 82.221.100.134 | 4 | 1785175305 | 1796148287 | EU | IS | Reykjavik | 50613 |  |
 | 82.221.100.12 | 4 | 1763568250 | 1796148287 | EU | IS | Reykjavik | 50613 |  |
-| 82.197.182.161 | 4 | 1698437939 | 1796148287 | EU | CH | Unterägeri | 13030 | 161-182-197-82.init7.net |
+| 82.197.182.161 | 4 | 1698437939 | 1796148287 | EU | CH | Berikon | 13030 | 161-182-197-82.init7.net |
 | 82.163.7.222 | 4 | 1794247323 | 1796148287 | EU | CH | Gland | 8851 |  |
 | 82.163.7.220 | 4 | 1794247323 | 1796148287 | EU | CH | Gland | 8851 |  |
 | 82.153.138.184 | 4 | 1741201302 | 1796148286 | EU | RO | Orăştie | 206509 |  |
@@ -136,7 +136,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 62.83.136.213 | 4 | 1795716125 | 1796148283 | EU | DE | Nuremberg | 12430 | v2202611421174567138.luckysrv.de |
 | 62.182.84.146 | 4 | 1698437983 | 1796148283 | EU | UA | Kyiv | 30860 | ml148.spryraven.com |
 | 62.133.45.2 | 4 | 1698437972 | 1796148283 | EU | RO | Bucharest | 9009 |  |
-| 61.220.100.193 | 4 | 1780329827 | 1796148283 | AS | TW | Hsinchu | 3462 | 61-220-100-193.hinet-ip.hinet.net |
+| 61.220.100.193 | 4 | 1780329827 | 1796148283 | AS | TW | Zhubei | 3462 | 61-220-100-193.hinet-ip.hinet.net |
 | 57.129.91.235 | 4 | 1748898206 | 1796148283 | EU | DE | Frankfurt am Main | 16276 | exit1.mit-security.at |
 | 54.36.111.72 | 4 | 1756422227 | 1796148283 | EU | DE | Frankfurt am Main | 16276 | ns3112187.ip-54-36-111.eu |
 | 54.36.108.162 | 4 | 1698437969 | 1796148283 | EU | FR |  | 16276 | ns3112521.ip-54-36-108.eu |
