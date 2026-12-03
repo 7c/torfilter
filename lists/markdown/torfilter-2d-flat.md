@@ -4,7 +4,7 @@ Last seen within 48 hours
 
 Count : 2265
 
-Generated: 2026-12-03T06:00:06.388Z
+Generated: 2026-12-03T07:00:09.585Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -338,15 +338,15 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a0e:bfc0:0:34::4378 | 6 | 1794421850 | 1796234668 | EU | HR | Sisak | 211619 | vps37354.maxko-hosting.net |
 | 2a0e:bfc0:0:1c::426a | 6 | 1789409019 | 1796234668 | EU | HR | Sisak | 211619 |  |
 | 2a0e:97c0:713:20::1 | 6 | 1795197874 | 1796234668 | EU | CH |  | 58057 | de.tor-exit.org |
-| 2a0e:97c0:3e3:460:1337:b40b:1337:11 | 6 | 1748779387 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b20b:1337:9 | 6 | 1747803808 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b10b:1337:8 | 6 | 1747814597 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b05b:1337:6 | 6 | 1747775001 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b04b:1337:5 | 6 | 1747713804 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b03b:1337:4 | 6 | 1747735410 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b02b:1337:3 | 6 | 1747893788 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b01b:1337:2 | 6 | 1747864994 | 1796234668 | EU | CH |  | 213250 |  |
-| 2a0e:97c0:3e3:460:1337:b00b:1337:1 | 6 | 1747688595 | 1796234668 | EU | CH |  | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b40b:1337:11 | 6 | 1748779387 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b20b:1337:9 | 6 | 1747803808 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b10b:1337:8 | 6 | 1747814597 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b05b:1337:6 | 6 | 1747775001 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b04b:1337:5 | 6 | 1747713804 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b03b:1337:4 | 6 | 1747735410 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b02b:1337:3 | 6 | 1747893788 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b01b:1337:2 | 6 | 1747864994 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
+| 2a0e:97c0:3e3:460:1337:b00b:1337:1 | 6 | 1747688595 | 1796234668 | EU | DE | Frankfurt am Main | 213250 |  |
 | 2a0e:7d43:0:ca::1 | 6 | 1794247460 | 1796234668 | EU | CH |  |  |  |
 | 2a0e:7d43:0:38::1 | 6 | 1794247460 | 1796234667 | EU | CH |  |  | gancrazus.giize.com |
 | 2a0e:1d80:20:734c::1 | 6 | 1781467459 | 1796234667 | AS | JP | Tokyo | 9009 |  |
