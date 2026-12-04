@@ -4,7 +4,7 @@ Last seen within 744 hours
 
 Count : 2623
 
-Generated: 2026-12-04T06:00:06.648Z
+Generated: 2026-12-04T07:00:08.779Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 744 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -879,7 +879,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2620:7:6003::103 | 6 | 1785434596 | 1796321034 | NA | US |  |  |  |
 | 2620:7:6003::102 | 6 | 1785434596 | 1796321033 | NA | US |  |  |  |
 | 2620:7:6003::101 | 6 | 1785434596 | 1796321033 | NA | US |  |  |  |
-| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1796321033 | NA | US | Providence | 6315 | this.is.a.tor.node.xmission.com |
+| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1796321033 | NA | US | Midvale | 6315 | this.is.a.tor.node.xmission.com |
 | 2607:f530:9002::19 | 6 | 1754348549 | 1796321033 | NA | CA |  | 10996 |  |
 | 2607:f130:0:1e8:210::beef | 6 | 1790705044 | 1796321033 | NA | US | Los Angeles | 35916 | asylum.corewars.net |
 | 2607:9d00:2000:32e::8266:39b7 | 6 | 1796234629 | 1796321033 | NA | US |  |  |  |
@@ -2100,7 +2100,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 138.59.18.110 | 4 | 1698437958 | 1796320944 | NA | CR |  | 52423 |  |
 | 138.226.243.223 | 4 | 1796148136 | 1796320944 | EU | NL | Haarlem |  | dedicated.sollutium.com |
 | 138.197.124.121 | 4 | 1782792103 | 1796320944 | NA | US | Clifton | 14061 |  |
-| 137.220.120.168 | 4 | 1794939114 | 1796320944 | EU | GB | Salford | 56478 | 137.220.120.168.bcube.co.uk |
+| 137.220.120.168 | 4 | 1794939114 | 1796320944 | EU | GB | Manchester | 56478 | 137.220.120.168.bcube.co.uk |
 | 136.244.111.163 | 4 | 1698437978 | 1796320944 | EU | NL | Amsterdam | 20473 | 136.244.111.163.vultrusercontent.com |
 | 135.125.233.127 | 4 | 1704679314 | 1796320943 | EU | DE | Limburg an der Lahn | 16276 | vps-69130620.vps.ovh.net |
 | 134.209.157.140 | 4 | 1791914723 | 1796320943 | AS | IN | Bengaluru | 14061 |  |
@@ -2591,7 +2591,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a14:c380:90:1a::a | 6 | 1776305032 | 1794074656 | EU | DE |  |  |  |
 | 2a02:6f8:2020:206:b::141 | 6 | 1794074631 | 1794074631 | EU | GB |  | 39287 | c6a7ce8d.vpn.njalla.net |
 | 81.90.116.177 | 4 | 1793988121 | 1794074522 | EU | EE | Tartu | 2586 | 81-90-116-177.ip.elisa.ee |
-| 66.252.54.34 | 4 | 1793815336 | 1794074520 | NA | US | Gorham | 11847 | 66-252-54-34.static.me-south.gonetspeed.com |
+| 66.252.54.34 | 4 | 1793815336 | 1794074520 | NA | US | South Portland | 11847 | 66-252-54-34.static.me-south.gonetspeed.com |
 | 89.125.13.177 | 4 | 1792346515 | 1794074512 | EU | EE | Tallinn | 25441 | vm219286.hosted-by.qwins.co |
 | 203.202.232.130 | 4 | 1788544901 | 1794074493 | AS | TR | Istanbul | 18229 |  |
 | 203.202.232.123 | 4 | 1788544901 | 1794074493 | AS | TR | Istanbul | 18229 |  |
