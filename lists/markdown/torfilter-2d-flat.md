@@ -4,7 +4,7 @@ Last seen within 48 hours
 
 Count : 2280
 
-Generated: 2026-12-05T06:00:05.753Z
+Generated: 2026-12-05T07:00:06.651Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -136,7 +136,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 62.83.136.213 | 4 | 1795716125 | 1796407543 | EU | DE | Nuremberg | 12430 | v2202611421174567138.luckysrv.de |
 | 62.182.84.146 | 4 | 1698437983 | 1796407543 | EU | UA | Kyiv | 30860 | ml148.spryraven.com |
 | 62.133.45.2 | 4 | 1698437972 | 1796407543 | EU | RO | Bucharest | 9009 |  |
-| 61.220.100.193 | 4 | 1780329827 | 1796407543 | AS | TW | Zhubei | 3462 | 61-220-100-193.hinet-ip.hinet.net |
+| 61.220.100.193 | 4 | 1780329827 | 1796407543 | AS | TW | Hsinchu | 3462 | 61-220-100-193.hinet-ip.hinet.net |
 | 57.129.91.235 | 4 | 1748898206 | 1796407543 | EU | DE | Frankfurt am Main | 16276 | exit1.mit-security.at |
 | 57.129.201.204 | 4 | 1796234531 | 1796407543 | EU | GB | Bexley |  | vps-c3c409ee.vps.ovh.net |
 | 54.36.111.72 | 4 | 1756422227 | 1796407542 | EU | DE | Frankfurt am Main | 16276 | ns3112187.ip-54-36-111.eu |
