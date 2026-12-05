@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2288
 
-Generated: 2026-12-05T05:00:08.452Z
+Generated: 2026-12-05T06:00:05.753Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
