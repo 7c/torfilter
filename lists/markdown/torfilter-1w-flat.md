@@ -2,15 +2,16 @@
 # TORFilter
 Last seen within 168 hours
 
-Count : 2321
+Count : 2322
 
-Generated: 2026-12-06T11:00:08.409Z
+Generated: 2026-12-06T12:00:05.969Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
 
 | ip | ipversion | firstseen | lastseen | continentcode | countrycode | city | ASN | rdns |
 |---|---|---|---|---|---|---|---|---|
+| 104.28.194.9 | 4 | 1796557880 | 1796557880 | NA | US | Dallas | 13335 |  |
 | 96.44.167.216 | 4 | 1794421712 | 1796493904 | NA | CA | Toronto | 8100 | 96-44-167-216-host.colocrossing.com |
 | 96.44.167.209 | 4 | 1794333733 | 1796493903 | NA | CA | Toronto | 8100 | 96-44-167-209-host.colocrossing.com |
 | 96.44.160.134 | 4 | 1795197897 | 1796493903 | NA | US | Los Angeles | 8100 |  |
