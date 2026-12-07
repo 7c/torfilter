@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 12 hours
 
-Count : 2262
+Count : 2261
 
-Generated: 2026-12-06T23:00:06.723Z
+Generated: 2026-12-07T00:00:07.924Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 12 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2272,5 +2272,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 192.42.116.99 | 4 | 1771963494 | 1796580092 | EU | NL |  | 1101 |  |
 | 192.42.116.44 | 4 | 1771967050 | 1796580092 | EU | NL |  | 1101 |  |
 | 192.42.116.12 | 4 | 1771956250 | 1796580092 | EU | NL |  | 1101 | hviv-bare.as1101.net |
-| 104.28.194.9 | 4 | 1796557880 | 1796557880 | NA | US | Dallas | 13335 |  |
 
