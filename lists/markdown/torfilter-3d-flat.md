@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2284
 
-Generated: 2026-12-08T06:00:08.519Z
+Generated: 2026-12-08T07:00:07.359Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -31,10 +31,10 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 94.16.115.121 | 4 | 1725235399 | 1796667370 | EU | DE | Nuremberg | 197540 | tor-exit.okade.pro |
 | 94.156.152.2 | 4 | 1792173718 | 1796667370 | EU | BG |  | 8100 |  |
 | 94.142.241.194 | 4 | 1698437944 | 1796667370 | EU | NL | Amsterdam | 8283 | tor-exit.vrij-heid.nl |
-| 93.99.104.40 | 4 | 1725152598 | 1796667370 | EU | CZ | Kunovice | 16019 | 40.104.99.93.finalhosting.cz |
-| 93.99.104.194 | 4 | 1698437961 | 1796667370 | EU | CZ | Kunovice | 16019 | zarni.haribaned.com |
-| 93.99.104.18 | 4 | 1698437961 | 1796667370 | EU | CZ | Kunovice | 16019 | 18.104.99.93.finalhosting.cz |
-| 93.99.104.128 | 4 | 1698437971 | 1796667370 | EU | CZ | Kunovice | 16019 | 128.104.99.93.finalhosting.cz |
+| 93.99.104.40 | 4 | 1725152598 | 1796667370 | EU | CZ | Uherský Ostroh | 16019 | 40.104.99.93.finalhosting.cz |
+| 93.99.104.194 | 4 | 1698437961 | 1796667370 | EU | CZ | Uherský Ostroh | 16019 | zarni.haribaned.com |
+| 93.99.104.18 | 4 | 1698437961 | 1796667370 | EU | CZ | Uherský Ostroh | 16019 | 18.104.99.93.finalhosting.cz |
+| 93.99.104.128 | 4 | 1698437971 | 1796667370 | EU | CZ | Uherský Ostroh | 16019 | 128.104.99.93.finalhosting.cz |
 | 93.95.227.37 | 4 | 1740013526 | 1796667370 | EU | IS |  | 44925 | vps-93-95-227-37.1984.is |
 | 93.127.143.163 | 4 | 1795025580 | 1796667370 | NA | US | Kansas City | 62336 |  |
 | 93.123.12.112 | 4 | 1698437987 | 1796667370 | EU | BG |  | 34224 |  |
@@ -633,7 +633,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a02:ed06::222 | 6 | 1698438302 | 1796667327 | EU | NO |  | 50304 |  |
 | 2a02:c207:2322:2757::1 | 6 | 1775991792 | 1796667326 | EU | FR | Lauterbourg | 51167 | vps7.fibraservi.eu |
 | 2a02:c204:2195:2012::1 | 6 | 1729983784 | 1796667326 | EU | GB | Portsmouth | 51167 |  |
-| 2a02:8010:677e:f9d0:215:5dff:fe01:210c | 6 | 1709522267 | 1796667326 | EU | GB | Sutton | 13037 |  |
+| 2a02:8010:677e:f9d0:215:5dff:fe01:210c | 6 | 1709522267 | 1796667326 | EU | GB | Newtown | 13037 |  |
 | 2a02:ec0:209:10::4 | 6 | 1698438301 | 1796667326 | EU | FR |  | 41653 | exit-1.fr.tor.aquaray.com |
 | 2a02:898:ab5e:9050::2 | 6 | 1796407504 | 1796667326 | EU | NL | Amsterdam | 8283 | mithlond.ams1.nl.exped.systems |
 | 2a02:418:6017::148 | 6 | 1698438301 | 1796667326 | EU | CH |  | 29691 | tor3e3.digitale-gesellschaft.ch |
@@ -944,7 +944,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2605:6400:10:1008:1111:1111:1111:1111 | 6 | 1700249216 | 1796667304 | NA | US | Staten Island | 53667 | tor-exit.cyberjake.xyz |
 | 2605:6400:10:1ab:2605:6400:10:1ab | 6 | 1709270183 | 1796667304 | NA | US | Staten Island | 53667 | tor-exit-http-readme.hackb.2mpd.com |
 | 2604:e580:ffff:ff00::85 | 6 | 1786039398 | 1796667304 | NA | US |  | 2900 |  |
-| 2604:b480:3:6::2 | 6 | 1698438282 | 1796667304 | NA | US |  | 46841 | ghatanothoa.unzane.com |
+| 2604:b480:3:6::2 | 6 | 1698438282 | 1796667304 | NA | US | Hillsboro | 46841 | ghatanothoa.unzane.com |
 | 2604:2dc0:202:300::ed3 | 6 | 1698438282 | 1796667303 | NA | US |  | 16276 | tor2.teitel.net |
 | 2604:2280:dead:beef::1:27 | 6 | 1792951408 | 1796667303 | NA | US |  |  |  |
 | 2602:ff16:3::1:3c0:0:1 | 6 | 1737547343 | 1796667303 | NA | US |  | 29802 |  |
@@ -1599,8 +1599,8 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:67c:89c:702:1ce:1ce:babe:1 | 6 | 1698438262 | 1796667257 | EU | DK |  | 210731 | tor-project-exit1.dotsrc.org |
 | 2001:67c:89c:666::1 | 6 | 1698438262 | 1796667257 | EU | DK |  | 210731 | relay-02.torproject.net |
 | 2001:638:301:f732::150 | 6 | 1700589919 | 1796667257 | EU | DE | Fulda | 680 | tor.rz.hs-fulda.de |
-| 2001:620:20d0::24 | 6 | 1698438258 | 1796667257 | EU | CH | Lucerne | 559 | tor5e3.digitale-gesellschaft.ch |
-| 2001:620:20d0::23 | 6 | 1698438258 | 1796667257 | EU | CH | Lucerne | 559 | tor5e1.digitale-gesellschaft.ch |
+| 2001:620:20d0::24 | 6 | 1698438258 | 1796667257 | EU | CH | Chavannes | 559 | tor5e3.digitale-gesellschaft.ch |
+| 2001:620:20d0::23 | 6 | 1698438258 | 1796667257 | EU | CH | Chavannes | 559 | tor5e1.digitale-gesellschaft.ch |
 | 2001:5a8:601:17::19:249d | 6 | 1796667257 | 1796667257 | NA | US | Richmond | 46375 |  |
 | 200.122.181.2 | 4 | 1698437975 | 1796667257 | NA | CR | San José | 3790 |  |
 | 2.56.119.122 | 4 | 1795456928 | 1796667257 | NA | US | Los Angeles | 35913 |  |
@@ -1688,7 +1688,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 188.68.36.28 | 4 | 1727431328 | 1796667251 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---42.artikel5ev.de |
 | 188.239.191.25 | 4 | 1730894529 | 1796667251 | EU | NL | Amsterdam | 211895 | bernd.tor-exit.mxmla.de |
 | 185.82.219.109 | 4 | 1698437993 | 1796667251 | EU | BG | Sofia | 59729 | tornode2.vds-114833.com |
-| 185.67.82.114 | 4 | 1698437943 | 1796667250 | EU | FI |  | 20904 | tor-ou.effi.org |
+| 185.67.82.114 | 4 | 1698437943 | 1796667250 | EU | FI | Paimio | 20904 | tor-ou.effi.org |
 | 185.56.171.94 | 4 | 1698437988 | 1796667250 | EU | IT |  | 3242 | pengy.lsd.cat |
 | 185.42.170.203 | 4 | 1698437982 | 1796667250 | EU | NO | Oslo | 62248 | exit01.tor.anduin.net |
 | 185.35.202.222 | 4 | 1698437935 | 1796667250 | EU | NO |  | 50304 | tor-proxy-readme.hackeriet.no |
@@ -1716,7 +1716,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.235.146.29 | 4 | 1698437952 | 1796667249 | EU | FR |  | 39405 |  |
 | 185.233.100.23 | 4 | 1698437957 | 1796667249 | EU | FR |  | 198985 | elenagb.nos-oignons.net |
 | 185.231.33.38 | 4 | 1757844129 | 1796667249 | AF | SC |  |  |  |
-| 185.231.101.53 | 4 | 1785780108 | 1796667249 | EU | SE |  | 30893 |  |
+| 185.231.101.53 | 4 | 1785780108 | 1796667249 | EU | SE | Stockholm | 30893 |  |
 | 185.227.68.78 | 4 | 1698437932 | 1796667248 | EU | FI | Helsinki | 206804 |  |
 | 185.227.134.106 | 4 | 1698437965 | 1796667248 | NA | US | Seattle | 141995 | vmi1262847.contaboserver.net |
 | 185.225.69.232 | 4 | 1698438001 | 1796667248 | EU | HU | Budapest | 30836 |  |
@@ -2122,7 +2122,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1796667220 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1796667219 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1796667219 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1796667219 | EU | SE | Sollebrunn | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1796667219 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1796667219 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1796667219 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.8.181 | 4 | 1698437934 | 1796667219 | EU | LU | Luxembourg | 53667 | tor-exit-2.aa78i2efsewr0neeknk.xyz |
