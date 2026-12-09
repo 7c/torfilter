@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2285
 
-Generated: 2026-12-09T06:00:08.635Z
+Generated: 2026-12-09T07:00:08.900Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -942,7 +942,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2605:6400:10:1008:1111:1111:1111:1111 | 6 | 1700249216 | 1796753035 | NA | US | Staten Island | 53667 | tor-exit.cyberjake.xyz |
 | 2605:6400:10:1ab:2605:6400:10:1ab | 6 | 1709270183 | 1796753035 | NA | US | Staten Island | 53667 | tor-exit-http-readme.hackb.2mpd.com |
 | 2604:e580:ffff:ff00::85 | 6 | 1786039398 | 1796753035 | NA | US |  | 2900 |  |
-| 2604:b480:3:6::2 | 6 | 1698438282 | 1796753034 | NA | US | Hillsboro | 46841 | ghatanothoa.unzane.com |
+| 2604:b480:3:6::2 | 6 | 1698438282 | 1796753034 | NA | US |  | 46841 | ghatanothoa.unzane.com |
 | 2604:2dc0:202:300::ed3 | 6 | 1698438282 | 1796753034 | NA | US |  | 16276 | tor2.teitel.net |
 | 2604:2280:dead:beef::1:27 | 6 | 1792951408 | 1796753034 | NA | US |  |  |  |
 | 2602:ff16:3::1:3c0:0:1 | 6 | 1737547343 | 1796753034 | NA | US |  | 29802 |  |
@@ -1602,7 +1602,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:620:20d0::23 | 6 | 1698438258 | 1796752986 | EU | CH | Chavannes | 559 | tor5e1.digitale-gesellschaft.ch |
 | 2001:5a8:601:17::19:37ae | 6 | 1796752986 | 1796752986 | NA | US | Richmond | 46375 |  |
 | 200.122.181.2 | 4 | 1698437975 | 1796752985 | NA | CR | San José | 3790 |  |
-| 2.56.119.122 | 4 | 1795456928 | 1796752985 | NA | US | Los Angeles | 35913 |  |
+| 2.56.119.122 | 4 | 1795456928 | 1796752985 | EU | SE | Stockholm | 35913 |  |
 | 2.56.10.36 | 4 | 1725174125 | 1796752985 | EU | NL |  | 213373 |  |
 | 2.29.201.23 | 4 | 1795370525 | 1796752985 | EU | FI | Helsinki | 12576 | static.23.201.29.2.clients.your-server.de |
 | 199.19.77.18 | 4 | 1792778563 | 1796752985 | EU | PL | Gdansk | 53340 | tor-exit.gda.pl.3k33.pl |
@@ -1639,8 +1639,8 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 194.15.112.133 | 4 | 1698437942 | 1796752983 | EU | UA |  | 213354 |  |
 | 193.36.132.21 | 4 | 1730898136 | 1796752983 | EU | NL | Amsterdam | 211895 | tanja.tor-exit.mxmla.de |
 | 193.26.115.229 | 4 | 1795802528 | 1796752983 | EU | RO | Bucharest | 23470 | exit01.nologs.lol |
-| 193.239.232.235 | 4 | 1759165334 | 1796752983 | NA | US |  | 41634 |  |
-| 193.239.232.102 | 4 | 1698437972 | 1796752983 | NA | US |  | 41634 |  |
+| 193.239.232.235 | 4 | 1759165334 | 1796752983 | EU | SE | Stockholm | 41634 |  |
+| 193.239.232.102 | 4 | 1698437972 | 1796752983 | EU | SE | Stockholm | 41634 |  |
 | 193.238.152.133 | 4 | 1790791380 | 1796752982 | EU | UA | Kyiv | 15626 | tornode1.open-the-ip-in-a-browser.vds-114821.com |
 | 193.218.118.89 | 4 | 1698438004 | 1796752982 | EU | FR |  | 207656 | 89.118.218.193.urdn.com.ua |
 | 193.218.118.85 | 4 | 1796148126 | 1796752982 | EU | FR |  | 207656 | 85.118.218.193.urdn.com.ua |
@@ -1686,7 +1686,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 188.68.36.28 | 4 | 1727431328 | 1796752979 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---42.artikel5ev.de |
 | 188.239.191.25 | 4 | 1730894529 | 1796752979 | EU | NL | Amsterdam | 211895 | bernd.tor-exit.mxmla.de |
 | 185.82.219.109 | 4 | 1698437993 | 1796752979 | EU | BG | Sofia | 59729 | tornode2.vds-114833.com |
-| 185.67.82.114 | 4 | 1698437943 | 1796752979 | EU | FI | Paimio | 20904 | tor-ou.effi.org |
+| 185.67.82.114 | 4 | 1698437943 | 1796752979 | EU | FI |  | 20904 | tor-ou.effi.org |
 | 185.56.171.94 | 4 | 1698437988 | 1796752979 | EU | IT |  | 3242 | pengy.lsd.cat |
 | 185.42.170.203 | 4 | 1698437982 | 1796752979 | EU | NO | Oslo | 62248 | exit01.tor.anduin.net |
 | 185.35.202.222 | 4 | 1698437935 | 1796752979 | EU | NO |  | 50304 | tor-proxy-readme.hackeriet.no |
@@ -2077,7 +2077,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 144.76.187.208 | 4 | 1792605729 | 1796752950 | EU | DE | Falkenstein | 24940 | static.208.187.76.144.clients.your-server.de |
 | 143.20.185.77 | 4 | 1785175306 | 1796752950 | NA | US |  | 11003 | exitnode.dk |
 | 143.20.166.14 | 4 | 1774537308 | 1796752950 | AS | MY | Kuala Lumpur | 11003 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1796752950 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1796752950 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 142.249.174.14 | 4 | 1794247316 | 1796752950 | EU | NL | Amsterdam |  | tor1.ams.as205941.org |
 | 141.98.11.62 | 4 | 1698437958 | 1796752950 | EU | LT | Vilnius | 209605 | srv-141-98-11-62.serveroffer.net |
 | 141.76.72.140 | 4 | 1787076112 | 1796752950 | EU | DE | Dresden | 680 | tor1.ps.cs.tu-dresden.de |
@@ -2119,7 +2119,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1796752947 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1796752947 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1796752947 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1796752947 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1796752947 | EU | SE | Sollebrunn | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1796752947 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1796752947 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.8.181 | 4 | 1698437934 | 1796752947 | EU | LU | Luxembourg | 53667 | tor-exit-2.aa78i2efsewr0neeknk.xyz |
