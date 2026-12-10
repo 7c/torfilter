@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2309
 
-Generated: 2026-12-10T06:00:08.118Z
+Generated: 2026-12-10T07:00:08.611Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -651,7 +651,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a01:270:9847::1 | 6 | 1740207765 | 1796839449 | EU | HU |  | 41075 | torexitspeakfreely.com |
 | 2a00:da00:f460:f800::1 | 6 | 1772082228 | 1796839449 | EU | GB |  | 8560 | uk.cloud-ip.cc |
 | 2a00:99a0:0:1000::2 | 6 | 1698438300 | 1796839449 | EU | FR |  | 28855 | tor.laquadrature.net |
-| 2a00:7b80:452:7000::214 | 6 | 1795457042 | 1796839449 | EU | NL |  | 62370 | tor-exit |
+| 2a00:7b80:452:7000::214 | 6 | 1795457042 | 1796839449 | EU | NL | Rotterdam | 62370 | tor-exit |
 | 2a00:74a0:e000:1003::114 | 6 | 1734346954 | 1796839449 | EU | FI |  | 20904 |  |
 | 2a00:63c1:e:216::2 | 6 | 1781107385 | 1796839449 | EU | AT | Vienna | 44133 |  |
 | 2a00:63c1:c:14::2 | 6 | 1698438786 | 1796839449 | EU | AT | Vienna | 44133 | ipaxAT.tor-relay.de |
@@ -1618,7 +1618,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.176 | 4 | 1777143768 | 1796839380 | EU | SE |  | 39287 | c6a7ceb0.vpn.njalla.net |
 | 195.88.74.206 | 4 | 1698437962 | 1796839380 | EU | BG |  | 48900 |  |
 | 195.47.238.50 | 4 | 1766206960 | 1796839380 | EU | SE | Stockholm | 30893 |  |
-| 195.20.205.214 | 4 | 1795456928 | 1796839380 | EU | NL |  | 62370 | tor-exit |
+| 195.20.205.214 | 4 | 1795456928 | 1796839380 | EU | NL | Rotterdam | 62370 | tor-exit |
 | 195.176.3.24 | 4 | 1698437941 | 1796839379 | EU | CH | Zurich | 559 | tor5e3.digitale-gesellschaft.ch |
 | 195.176.3.23 | 4 | 1698437933 | 1796839379 | EU | CH | Zurich | 559 | tor5e1.digitale-gesellschaft.ch |
 | 194.53.137.42 | 4 | 1769130732 | 1796839379 | EU | ES | Madrid | 9009 |  |
@@ -1682,7 +1682,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 188.68.36.28 | 4 | 1727431328 | 1796839375 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---42.artikel5ev.de |
 | 188.239.191.25 | 4 | 1730894529 | 1796839375 | EU | NL | Amsterdam | 211895 | bernd.tor-exit.mxmla.de |
 | 185.82.219.109 | 4 | 1698437993 | 1796839375 | EU | BG | Sofia | 59729 | tornode2.vds-114833.com |
-| 185.67.82.114 | 4 | 1698437943 | 1796839375 | EU | FI |  | 20904 | tor-ou.effi.org |
+| 185.67.82.114 | 4 | 1698437943 | 1796839375 | EU | FI | Paimio | 20904 | tor-ou.effi.org |
 | 185.56.171.94 | 4 | 1698437988 | 1796839375 | EU | IT |  | 3242 | pengy.lsd.cat |
 | 185.42.170.203 | 4 | 1698437982 | 1796839375 | EU | NO | Oslo | 62248 | exit01.tor.anduin.net |
 | 185.35.202.222 | 4 | 1698437935 | 1796839375 | EU | NO |  | 50304 | tor-proxy-readme.hackeriet.no |
