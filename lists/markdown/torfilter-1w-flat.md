@@ -4,7 +4,7 @@ Last seen within 168 hours
 
 Count : 2350
 
-Generated: 2026-12-11T06:00:07.211Z
+Generated: 2026-12-11T07:00:08.813Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -106,7 +106,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 77.48.28.204 | 4 | 1698437945 | 1796925899 | EU | CZ | Brno | 16019 | 204.28.48.77.finalhosting.cz |
 | 77.48.28.193 | 4 | 1698438003 | 1796925899 | EU | CZ | Brno | 16019 | 193.28.48.77.finalhosting.cz |
 | 74.208.77.132 | 4 | 1762301038 | 1796925899 | NA | US |  | 8560 | pikamon.net |
-| 69.163.77.166 | 4 | 1770613480 | 1796925898 | NA | US | Fairview | 36103 | tor-relay-1.toodenwable.net |
+| 69.163.77.166 | 4 | 1770613480 | 1796925898 | NA | US | Santaquin | 36103 | tor-relay-1.toodenwable.net |
 | 69.12.83.6 | 4 | 1783281907 | 1796925898 | NA | US |  | 8100 |  |
 | 69.12.83.3 | 4 | 1782835422 | 1796925898 | NA | US |  | 8100 |  |
 | 69.12.83.253 | 4 | 1795025580 | 1796925898 | NA | US |  | 8100 |  |
@@ -2097,7 +2097,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 144.76.187.208 | 4 | 1792605729 | 1796925747 | EU | DE | Falkenstein | 24940 | static.208.187.76.144.clients.your-server.de |
 | 143.20.185.77 | 4 | 1785175306 | 1796925747 | NA | US |  | 11003 | exitnode.dk |
 | 143.20.166.14 | 4 | 1774537308 | 1796925747 | AS | MY | Kuala Lumpur | 11003 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1796925747 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1796925747 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 142.249.174.14 | 4 | 1794247316 | 1796925747 | EU | NL | Amsterdam |  | tor1.ams.as205941.org |
 | 141.98.11.62 | 4 | 1698437958 | 1796925747 | EU | LT | Vilnius | 209605 | srv-141-98-11-62.serveroffer.net |
 | 141.76.72.140 | 4 | 1787076112 | 1796925747 | EU | DE | Dresden | 680 | tor1.ps.cs.tu-dresden.de |
@@ -2263,7 +2263,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 192.42.116.142 | 4 | 1771977852 | 1796925670 | EU | NL |  | 1101 |  |
 | 192.42.116.106 | 4 | 1774908096 | 1796925670 | EU | NL |  | 1101 |  |
 | 23.151.8.10 | 4 | 1782673273 | 1796925669 | NA | US |  | 11721 | 10.8.151.23.in-addr.arpa |
-| 109.228.160.190 | 4 | 1741111295 | 1796925664 | EU | SE | Sollebrunn | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1796925664 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 172.105.20.12 | 4 | 1742752900 | 1796925654 | NA | CA | Toronto | 63949 | 172-105-20-12.ip.linodeusercontent.com |
 | 102.130.117.167 | 4 | 1713301294 | 1796925651 | AF | ZA |  | 328364 |  |
 | 192.42.116.96 | 4 | 1771967052 | 1796925646 | EU | NL |  | 1101 |  |
