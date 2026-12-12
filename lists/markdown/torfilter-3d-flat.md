@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2305
 
-Generated: 2026-12-12T06:00:07.780Z
+Generated: 2026-12-12T07:00:09.116Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -1914,7 +1914,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 179.43.128.16 | 4 | 1698438007 | 1797012156 | EU | CH | Rümlang | 51852 | tellhonk.com |
 | 178.83.122.52 | 4 | 1790100144 | 1797012156 | EU | GB |  | 6830 |  |
 | 178.79.154.219 | 4 | 1706907777 | 1797012156 | EU | GB | London | 63949 | 178-79-154-219.ip.linodeusercontent.com |
-| 178.254.18.25 | 4 | 1698438219 | 1797012156 | EU | DE | Lichtenberg | 42730 | v45016.1blu.de |
+| 178.254.18.25 | 4 | 1698438219 | 1797012156 | EU | DE |  | 42730 | v45016.1blu.de |
 | 178.218.144.96 | 4 | 1710364272 | 1797012156 | EU | IT | Milan | 212508 | 178.218.144.96.lowhosting.org |
 | 178.218.144.64 | 4 | 1710108622 | 1797012156 | EU | IT | Milan | 212508 | 178.218.144.64.lowhosting.org |
 | 178.218.144.18 | 4 | 1698437980 | 1797012156 | EU | IT | Milan | 212508 | 178.218.144.18.lowhosting.org |
@@ -2070,7 +2070,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 144.76.187.208 | 4 | 1792605729 | 1797012144 | EU | DE | Falkenstein | 24940 | static.208.187.76.144.clients.your-server.de |
 | 143.20.185.77 | 4 | 1785175306 | 1797012144 | NA | US |  | 11003 | exitnode.dk |
 | 143.20.166.14 | 4 | 1774537308 | 1797012144 | AS | MY | Kuala Lumpur | 11003 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1797012144 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1797012144 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 142.249.174.14 | 4 | 1794247316 | 1797012144 | EU | NL | Amsterdam |  | tor1.ams.as205941.org |
 | 141.98.11.62 | 4 | 1698437958 | 1797012144 | EU | LT | Vilnius | 209605 | srv-141-98-11-62.serveroffer.net |
 | 141.76.72.140 | 4 | 1787076112 | 1797012144 | EU | DE | Dresden | 680 | tor1.ps.cs.tu-dresden.de |
