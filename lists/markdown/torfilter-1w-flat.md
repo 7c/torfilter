@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 168 hours
 
-Count : 2375
+Count : 2374
 
-Generated: 2026-12-13T11:00:06.294Z
+Generated: 2026-12-13T12:00:07.524Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2385,5 +2385,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.152 | 4 | 1706015294 | 1796580151 | EU | SE |  | 39287 | c6a7ce98.vpn.njalla.net |
 | 198.167.206.142 | 4 | 1762185665 | 1796580151 | EU | SE |  | 39287 | c6a7ce8e.vpn.njalla.net |
 | 45.9.156.110 | 4 | 1780441409 | 1796580128 | EU | BG | Sofia | 206003 | tor-exit.bg2.2cb.li |
-| 104.28.194.9 | 4 | 1796557880 | 1796557880 | NA | US | Dallas | 13335 |  |
 
