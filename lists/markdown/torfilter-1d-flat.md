@@ -4,7 +4,7 @@ Last seen within 24 hours
 
 Count : 2370
 
-Generated: 2026-12-15T06:00:07.438Z
+Generated: 2026-12-15T07:00:07.320Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 24 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -32,7 +32,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 94.16.121.91 | 4 | 1698437942 | 1797271510 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---9.artikel5ev.de |
 | 94.16.115.121 | 4 | 1725235399 | 1797271510 | EU | DE | Nuremberg | 197540 | tor-exit.okade.pro |
 | 94.156.152.2 | 4 | 1792173718 | 1797271510 | EU | BG |  | 8100 |  |
-| 94.142.241.194 | 4 | 1698437944 | 1797271510 | EU | NL | Amsterdam | 8283 | tor-exit.vrij-heid.nl |
+| 94.142.241.194 | 4 | 1698437944 | 1797271510 | EU | NL |  | 8283 | tor-exit.vrij-heid.nl |
 | 93.99.104.40 | 4 | 1725152598 | 1797271510 | EU | CZ | Uherský Ostroh | 16019 | 40.104.99.93.finalhosting.cz |
 | 93.99.104.194 | 4 | 1698437961 | 1797271510 | EU | CZ | Uherský Ostroh | 16019 | zarni.haribaned.com |
 | 93.99.104.18 | 4 | 1698437961 | 1797271510 | EU | CZ | Uherský Ostroh | 16019 | 18.104.99.93.finalhosting.cz |
@@ -346,28 +346,28 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a0e:1d80:13:b6d5::1 | 6 | 1753563783 | 1797271486 | EU | RO |  | 9009 |  |
 | 2a0e:1d80:13:51e8::1 | 6 | 1740528201 | 1797271486 | EU | RO |  | 9009 |  |
 | 2a0d:c2c0:1:4::2 | 6 | 1698438318 | 1797271486 | EU | DE |  | 44592 |  |
-| 2a0d:bbc7::f816:3eff:feef:f6be | 6 | 1782507805 | 1797271486 | NA | US |  |  | toricecreamexit.rathhansen.com |
+| 2a0d:bbc7::f816:3eff:feef:f6be | 6 | 1782507805 | 1797271486 | EU | SE |  |  | toricecreamexit.rathhansen.com |
 | 2a0c:e300:b:b::b | 6 | 1752523400 | 1797271486 | EU | FR |  | 198985 | elenagb.nos-oignons.net |
 | 2a0c:6a41:c13:1337::107 | 6 | 1747339434 | 1797271486 | EU | DE |  | 30823 |  |
 | 2a0c:5cc0:1:1::293c:1518 | 6 | 1717664571 | 1797271486 | EU | CY | Limassol | 197648 |  |
 | 2a0c:5700:3133:507:9e7b:4fff:fe4d:4813 | 6 | 1766207036 | 1797271486 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:5700:dc2:111:f21f:afff:fecf:d183 | 6 | 1785780236 | 1797271486 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:4d00:2:8::2 | 6 | 1757854999 | 1797271486 | AF | SC |  |  | onion.xor.sc |
-| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1797271486 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
-| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1797271485 | EU | DE | Bad Salzuflen | 60729 |  |
+| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1797271486 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1797271485 | EU | DE |  | 60729 |  |
 | 2a0b:f4c2:2::63 | 6 | 1698438318 | 1797271484 | EU | DE | Bad Salzuflen | 60729 | tor-exit-63.for-privacy.net |
 | 2a0b:f4c2:2::62 | 6 | 1698438318 | 1797271484 | EU | DE | Bad Salzuflen | 60729 | tor-exit-62.for-privacy.net |
 | 2a0b:f4c2:2::61 | 6 | 1698438318 | 1797271484 | EU | DE | Bad Salzuflen | 60729 | tor-exit-61.for-privacy.net |
@@ -629,7 +629,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a02:ed06::222 | 6 | 1698438302 | 1797271465 | EU | NO |  | 50304 |  |
 | 2a02:c207:2322:2757::1 | 6 | 1775991792 | 1797271465 | EU | FR | Lauterbourg | 51167 | vps7.fibraservi.eu |
 | 2a02:c204:2195:2012::1 | 6 | 1729983784 | 1797271464 | EU | GB | Portsmouth | 51167 |  |
-| 2a02:8010:677e:f9d0:215:5dff:fe01:210c | 6 | 1709522267 | 1797271464 | EU | GB | Newtown | 13037 |  |
+| 2a02:8010:677e:f9d0:215:5dff:fe01:210c | 6 | 1709522267 | 1797271464 | EU | GB | Sutton | 13037 |  |
 | 2a02:ec0:209:10::4 | 6 | 1698438301 | 1797271464 | EU | FR |  | 41653 | exit-1.fr.tor.aquaray.com |
 | 2a02:898:ab5e:9050::2 | 6 | 1796407504 | 1797271464 | EU | NL | Amsterdam | 8283 | mithlond.ams1.nl.exped.systems |
 | 2a02:418:6017::148 | 6 | 1698438301 | 1797271464 | EU | CH |  | 29691 | tor3e3.digitale-gesellschaft.ch |
@@ -1724,7 +1724,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 188.68.36.28 | 4 | 1727431328 | 1797271383 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---42.artikel5ev.de |
 | 188.239.191.25 | 4 | 1730894529 | 1797271383 | EU | NL | Amsterdam | 211895 | bernd.tor-exit.mxmla.de |
 | 185.82.219.109 | 4 | 1698437993 | 1797271383 | EU | BG | Sofia | 59729 | tornode2.vds-114833.com |
-| 185.67.82.114 | 4 | 1698437943 | 1797271383 | EU | FI | Paimio | 20904 | tor-ou.effi.org |
+| 185.67.82.114 | 4 | 1698437943 | 1797271383 | EU | FI |  | 20904 | tor-ou.effi.org |
 | 185.56.171.94 | 4 | 1698437988 | 1797271383 | EU | IT |  | 3242 | pengy.lsd.cat |
 | 185.42.170.203 | 4 | 1698437982 | 1797271382 | EU | NO | Oslo | 62248 | exit01.tor.anduin.net |
 | 185.35.202.222 | 4 | 1698437935 | 1797271382 | EU | NO |  | 50304 | tor-proxy-readme.hackeriet.no |
