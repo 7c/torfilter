@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 48 hours
 
-Count : 2415
+Count : 2414
 
-Generated: 2026-12-15T13:00:05.979Z
+Generated: 2026-12-15T14:00:07.803Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2425,5 +2425,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 57.129.201.204 | 4 | 1796234531 | 1797184935 | EU | GB | Bexley |  | vps-c3c409ee.vps.ovh.net |
 | 198.167.206.191 | 4 | 1706274371 | 1797184901 | EU | SE |  | 39287 | c6a7cebf.vpn.njalla.net |
 | 198.167.206.144 | 4 | 1702911996 | 1797184901 | EU | SE |  | 39287 | c6a7ce90.vpn.njalla.net |
-| 205.185.118.246 | 4 | 1797170193 | 1797170193 | NA | US | Las Vegas | 53667 | tor-exit |
 
