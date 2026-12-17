@@ -4,13 +4,61 @@ Last seen within 48 hours
 
 Count : 2409
 
-Generated: 2026-12-17T13:00:07.433Z
+Generated: 2026-12-17T14:00:07.106Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
 
 | ip | ipversion | firstseen | lastseen | continentcode | countrycode | city | ASN | rdns |
 |---|---|---|---|---|---|---|---|---|
+| 66.146.193.33 | 4 | 1698437947 | 1797516007 | NA | US |  | 26068 | OSH-NET-193-33.onshore.net |
+| 192.42.116.98 | 4 | 1771963494 | 1797516007 | EU | NL |  | 1101 |  |
+| 192.42.116.97 | 4 | 1771963494 | 1797516007 | EU | NL |  | 1101 |  |
+| 192.42.116.47 | 4 | 1771967051 | 1797516007 | EU | NL |  | 1101 |  |
+| 192.42.116.45 | 4 | 1771967050 | 1797516007 | EU | NL |  | 1101 |  |
+| 192.42.116.100 | 4 | 1772017353 | 1797516007 | EU | NL |  | 1101 |  |
+| 190.211.254.97 | 4 | 1698437951 | 1797516007 | EU | GB | London | 51852 | hostedby.privatelayer.com |
+| 139.99.172.11 | 4 | 1698437948 | 1797516007 | OC | AU | Sydney | 16276 | tor-exit-au-04.finlay.wattle.id.au |
+| 109.70.100.5 | 4 | 1698437945 | 1797516007 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.3 | 4 | 1698437949 | 1797516007 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.13 | 4 | 1698507085 | 1797516007 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 91.208.75.4 | 4 | 1698437944 | 1797516006 | EU | RO |  | 6718 |  |
+| 87.118.122.51 | 4 | 1698437938 | 1797516006 | EU | DE |  | 31103 | this-is-a-tor-exit-node---keywebtor3.artikel5ev.de |
+| 195.176.3.24 | 4 | 1698437941 | 1797516006 | EU | CH | Zurich | 559 | tor5e3.digitale-gesellschaft.ch |
+| 194.15.112.133 | 4 | 1698437942 | 1797516006 | EU | UA |  | 213354 |  |
+| 192.42.116.93 | 4 | 1771963493 | 1797516006 | EU | NL |  | 1101 |  |
+| 192.42.116.51 | 4 | 1771967051 | 1797516006 | EU | NL |  | 1101 |  |
+| 192.42.116.49 | 4 | 1771967051 | 1797516006 | EU | NL |  | 1101 |  |
+| 192.42.116.48 | 4 | 1771967051 | 1797516006 | EU | NL |  | 1101 |  |
+| 192.42.116.15 | 4 | 1698437950 | 1797516006 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv115.hviv.nl |
+| 192.42.116.13 | 4 | 1698437985 | 1797516006 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv113.hviv.nl |
+| 192.42.116.102 | 4 | 1771963488 | 1797516006 | EU | NL |  | 1101 |  |
+| 171.25.193.79 | 4 | 1698437940 | 1797516006 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
+| 162.251.5.152 | 4 | 1698437945 | 1797516006 | NA | US | Portland | 46841 | ghatanothoa.unzane.com |
+| 109.70.100.12 | 4 | 1698507085 | 1797516006 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 195.176.3.23 | 4 | 1698437933 | 1797516005 | EU | CH | Zurich | 559 | tor5e1.digitale-gesellschaft.ch |
+| 192.42.116.95 | 4 | 1771963493 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.94 | 4 | 1771963493 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.92 | 4 | 1771963493 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.50 | 4 | 1771967051 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.46 | 4 | 1771967051 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.43 | 4 | 1771967050 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.42 | 4 | 1771967050 | 1797516005 | EU | NL |  | 1101 |  |
+| 192.42.116.14 | 4 | 1698437977 | 1797516005 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv114.hviv.nl |
+| 190.120.229.98 | 4 | 1698437937 | 1797516005 | SA | PE | Santiago de Surco | 263812 | 98.ip-229-120-190.lim.pe.ipxon.net |
+| 109.70.100.7 | 4 | 1698507086 | 1797516005 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.6 | 4 | 1698437933 | 1797516005 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.2 | 4 | 1698437931 | 1797516005 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.11 | 4 | 1698507085 | 1797516005 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 87.118.116.103 | 4 | 1698437929 | 1797516004 | EU | DE |  | 31103 | ns.tor-exit-4.artikel5ev.de |
+| 80.67.167.81 | 4 | 1698437927 | 1797516004 | EU | FR | Paris | 2027 | nosoignons.cust.milkywan.net |
+| 192.42.116.99 | 4 | 1771963494 | 1797516004 | EU | NL |  | 1101 |  |
+| 192.42.116.44 | 4 | 1771967050 | 1797516004 | EU | NL |  | 1101 |  |
+| 192.42.116.12 | 4 | 1771956250 | 1797516004 | EU | NL |  | 1101 | hviv-bare.as1101.net |
+| 179.43.182.232 | 4 | 1698437931 | 1797516004 | EU | CH | Rümlang | 51852 | fastboy |
+| 171.25.193.25 | 4 | 1698437927 | 1797516004 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
+| 109.70.100.4 | 4 | 1698437928 | 1797516004 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
+| 109.70.100.1 | 4 | 1698437930 | 1797516004 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 96.44.167.216 | 4 | 1794421712 | 1797444410 | NA | CA | Toronto | 8100 | 96-44-167-216-host.colocrossing.com |
 | 96.44.167.209 | 4 | 1794333733 | 1797444410 | NA | CA | Toronto | 8100 | 96-44-167-209-host.colocrossing.com |
 | 96.44.160.134 | 4 | 1795197897 | 1797444410 | NA | US | Los Angeles | 8100 |  |
@@ -47,7 +95,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 91.92.109.126 | 4 | 1698438339 | 1797444408 | EU | BG |  | 34224 |  |
 | 91.219.237.39 | 4 | 1715875399 | 1797444408 | EU | HU | Budapest | 56322 | 85976148-stellar.serverastra.com |
 | 91.219.236.101 | 4 | 1706836484 | 1797444407 | EU | HU | Budapest | 56322 | sortie-tor.a-n-o-n-y-m-e.net |
-| 91.208.75.4 | 4 | 1698437944 | 1797444407 | EU | RO |  | 6718 |  |
 | 91.208.75.3 | 4 | 1698437964 | 1797444407 | EU | RO |  | 6718 |  |
 | 91.208.75.239 | 4 | 1698437990 | 1797444407 | EU | RO |  | 6718 |  |
 | 91.208.75.178 | 4 | 1698437967 | 1797444407 | EU | RO |  | 6718 |  |
@@ -65,11 +112,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 89.147.110.82 | 4 | 1704589004 | 1797444406 | EU | IS | Reykjavik | 44925 | vps-89-147-110-82.1984.is |
 | 89.147.110.251 | 4 | 1774235033 | 1797444406 | EU | IS | Reykjavik | 44925 | vps-89-147-110-251.1984.is |
 | 87.243.108.53 | 4 | 1792346516 | 1797444406 | EU | BG | Sofia | 8866 | 87-243-108-53.ip.btc-net.bg |
-| 87.118.122.51 | 4 | 1698437938 | 1797444406 | EU | DE |  | 31103 | this-is-a-tor-exit-node---keywebtor3.artikel5ev.de |
 | 87.118.122.30 | 4 | 1698437972 | 1797444406 | EU | DE |  | 31103 | this-is-a-tor-exit-node---keywebtor2.artikel5ev.de |
 | 87.118.116.90 | 4 | 1698437971 | 1797444406 | EU | DE |  | 31103 | this-is-a-tor-exit-node---keywebtor1.artikel5ev.de |
 | 87.118.116.12 | 4 | 1728129833 | 1797444406 | EU | DE |  | 31103 | tormachine.keymachine.de |
-| 87.118.116.103 | 4 | 1698437929 | 1797444406 | EU | DE |  | 31103 | ns.tor-exit-4.artikel5ev.de |
 | 87.118.110.27 | 4 | 1698437977 | 1797444406 | EU | DE |  | 31103 | www.miner.dk |
 | 87.106.76.226 | 4 | 1771427059 | 1797444406 | EU | GB |  | 8560 | uk.cloud-ip.cc |
 | 86.54.28.49 | 4 | 1737659139 | 1797444406 | EU | NL | Amsterdam | 206509 | tor-exit.afflicted.sh |
@@ -100,7 +145,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 81.17.18.50 | 4 | 1784570505 | 1797444404 | EU | CH | Zurich | 51852 | block1-che.interlayer.co.uk |
 | 81.16.33.42 | 4 | 1698437974 | 1797444404 | EU | AT |  | 13022 | www.tor-exitnode-read-this-html.epizy.com |
 | 80.67.172.162 | 4 | 1698437978 | 1797444404 | EU | FR |  | 20766 | algrothendieck.nos-oignons.net |
-| 80.67.167.81 | 4 | 1698437927 | 1797444403 | EU | FR | Paris | 2027 | nosoignons.cust.milkywan.net |
 | 80.241.60.207 | 4 | 1698437948 | 1797444403 | EU | DE | Berlin | 199118 | tor.mailbox.org |
 | 78.17.72.53 | 4 | 1795802528 | 1797444403 | EU | FI | Turku | 2110 | exit02.nologs.lol |
 | 78.159.121.136 | 4 | 1791914717 | 1797444403 | EU | DE |  | 28753 |  |
@@ -121,7 +165,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 66.63.170.141 | 4 | 1794592928 | 1797444402 | NA | CA | Toronto | 55154 | bazafirmlead2.pl |
 | 66.63.170.103 | 4 | 1794939114 | 1797444402 | NA | CA | Toronto | 55154 | 66-63-170-103-host.colocrossing.com |
 | 66.220.242.222 | 4 | 1698437956 | 1797444402 | NA | US | West Lebanon | 17356 | vtelinet-66-220-242-222.vermontel.net |
-| 66.146.193.33 | 4 | 1698437947 | 1797444402 | NA | US |  | 26068 | OSH-NET-193-33.onshore.net |
 | 65.87.223.26 | 4 | 1786125861 | 1797444402 | NA | US | Secaucus | 20472 | tor-exit.nj.us.3k33.pl |
 | 65.38.121.148 | 4 | 1797444245 | 1797444402 | EU | RO |  |  |  |
 | 64.190.76.4 | 4 | 1738170192 | 1797444402 | EU | IT | Turin | 11696 |  |
@@ -1679,8 +1722,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 195.88.74.206 | 4 | 1698437962 | 1797444290 | EU | BG |  | 48900 |  |
 | 195.47.238.50 | 4 | 1766206960 | 1797444290 | EU | SE | Stockholm | 30893 |  |
 | 195.20.205.214 | 4 | 1795456928 | 1797444290 | EU | NL | Rotterdam | 62370 | tor-exit |
-| 195.176.3.24 | 4 | 1698437941 | 1797444290 | EU | CH | Zurich | 559 | tor5e3.digitale-gesellschaft.ch |
-| 195.176.3.23 | 4 | 1698437933 | 1797444290 | EU | CH | Zurich | 559 | tor5e1.digitale-gesellschaft.ch |
 | 194.55.167.14 | 4 | 1758456137 | 1797444290 | EU | CY | Limassol | 48430 |  |
 | 194.53.137.42 | 4 | 1769130732 | 1797444290 | EU | ES | Madrid | 9009 |  |
 | 194.53.137.156 | 4 | 1740528139 | 1797444290 | EU | ES | Madrid | 9009 |  |
@@ -1693,7 +1734,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 194.15.113.171 | 4 | 1791914717 | 1797444289 | EU | CZ | Brno | 213354 | ip-194-15-113-171.mail.ready2gostreet.com |
 | 194.15.113.118 | 4 | 1698437982 | 1797444289 | EU | CZ | Brno | 213354 | smtp.exempleasavoir.fr |
 | 194.15.113.102 | 4 | 1791914717 | 1797444289 | EU | CZ | Brno | 213354 | preora.top |
-| 194.15.112.133 | 4 | 1698437942 | 1797444289 | EU | UA |  | 213354 |  |
 | 193.36.132.21 | 4 | 1730898136 | 1797444289 | EU | NL | Amsterdam | 211895 | tanja.tor-exit.mxmla.de |
 | 193.26.115.229 | 4 | 1795802528 | 1797444289 | EU | RO | Bucharest | 23470 | exit01.nologs.lol |
 | 193.239.232.235 | 4 | 1759165334 | 1797444289 | EU | SE | Stockholm | 41634 |  |
@@ -1732,10 +1772,8 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 192.210.214.86 | 4 | 1796493777 | 1797444286 | NA | US | Dallas | 36352 | 192-210-214-86-host.colocrossing.com |
 | 192.210.214.64 | 4 | 1794333733 | 1797444286 | NA | US | Dallas | 36352 | 192-210-214-64-host.colocrossing.com |
 | 192.108.48.150 | 4 | 1700589866 | 1797444286 | EU | DE | Fulda | 680 | tor.rz.hs-fulda.de |
-| 190.211.254.97 | 4 | 1698437951 | 1797444286 | EU | GB | London | 51852 | hostedby.privatelayer.com |
 | 190.211.254.232 | 4 | 1793470109 | 1797444286 | EU | GB | London | 51852 | hostedby.privatelayer.com |
 | 190.211.254.218 | 4 | 1787421703 | 1797444286 | EU | GB | London | 51852 | hostedby.privatelayer.com |
-| 190.120.229.98 | 4 | 1698437937 | 1797444286 | SA | PE | Santiago de Surco | 263812 | 98.ip-229-120-190.lim.pe.ipxon.net |
 | 190.120.229.2 | 4 | 1758258138 | 1797444286 | SA | PE | Santiago de Surco | 263812 | 2.ip-229-120-190.lim.pe.ipxon.net |
 | 190.103.179.98 | 4 | 1698507118 | 1797444286 | NA | MX |  | 263812 | 98.ip-179-103-190.cdmx.mx.ipxon.net |
 | 190.103.179.5 | 4 | 1790359327 | 1797444286 | NA | MX |  | 263812 | 5.ip-179-103-190.mex.mx.ipxon.net |
@@ -1994,7 +2032,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 180.150.226.99 | 4 | 1698437935 | 1797444268 | AS | KR |  | 45382 |  |
 | 180.149.44.204 | 4 | 1795629733 | 1797444268 | AS | AZ | Baku | 202422 | artbg80190.example.com |
 | 179.43.182.58 | 4 | 1698437960 | 1797444267 | EU | CH | Rümlang | 51852 | burgerfarm |
-| 179.43.182.232 | 4 | 1698437931 | 1797444267 | EU | CH | Rümlang | 51852 | fastboy |
 | 179.43.178.83 | 4 | 1795111346 | 1797444267 | EU | CH | Rümlang | 51852 | hostedby.privatelayer.com |
 | 179.43.159.78 | 4 | 1705031645 | 1797444267 | EU | CH | Rümlang | 51852 | hostedby.privatelayer.com |
 | 179.43.159.202 | 4 | 1781881315 | 1797444267 | EU | CH | Rümlang | 51852 | hostedby.privatelayer.com |
@@ -2039,7 +2076,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 171.25.193.82 | 4 | 1756771308 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.81 | 4 | 1756771308 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.80 | 4 | 1698437980 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
-| 171.25.193.79 | 4 | 1698437940 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.78 | 4 | 1698437964 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.77 | 4 | 1698437969 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.46 | 4 | 1776333656 | 1797444264 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
@@ -2050,7 +2086,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 171.25.193.37 | 4 | 1752537709 | 1797444264 | EU | SE |  | 198093 | mesh11.dfri.se |
 | 171.25.193.36 | 4 | 1752541464 | 1797444264 | EU | SE |  | 198093 | mesh10.dfri.se |
 | 171.25.193.35 | 4 | 1752541464 | 1797444263 | EU | SE |  | 198093 | mesh10.dfri.se |
-| 171.25.193.25 | 4 | 1698437927 | 1797444263 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.235 | 4 | 1698437959 | 1797444263 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.234 | 4 | 1698437953 | 1797444263 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
 | 171.25.193.20 | 4 | 1698437965 | 1797444263 | EU | SE |  | 198093 | tor-exit-read-me.dfri.se |
@@ -2064,7 +2099,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 166.70.207.2 | 4 | 1698437977 | 1797444263 | NA | US | Orem | 6315 | this.is.a.tor.node.xmission.com |
 | 165.73.242.163 | 4 | 1698437993 | 1797444263 | AF | ZA |  | 40676 |  |
 | 165.154.241.8 | 4 | 1796148126 | 1797444262 | AS | AE | Dubai | 142002 |  |
-| 162.251.5.152 | 4 | 1698437945 | 1797444262 | NA | US | Portland | 46841 | ghatanothoa.unzane.com |
 | 162.216.18.62 | 4 | 1726412493 | 1797444262 | NA | US | Cedar Knolls | 63949 | popeye.relaymagic.org |
 | 162.210.173.17 | 4 | 1698507090 | 1797444262 | NA | US |  | 46841 | suck.it.tor-exit.forked.net |
 | 162.19.7.11 | 4 | 1753830101 | 1797444262 | EU | FR |  | 16276 | ip11.ip-162-19-7.eu |
@@ -2140,7 +2174,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 141.239.158.222 | 4 | 1773525707 | 1797444257 | NA | US | Honolulu | 36149 | dhcp-141-239-158-222.hawaiiantel.net |
 | 140.233.190.47 | 4 | 1790100143 | 1797444257 | EU | RO | Bucharest |  | mail.georgyauwerx.be |
 | 139.99.8.57 | 4 | 1698437947 | 1797444257 | AS | SG | Singapore | 16276 | ns536014.ip-139-99-8.net |
-| 139.99.172.11 | 4 | 1698437948 | 1797444257 | OC | AU | Sydney | 16276 | tor-exit-au-04.finlay.wattle.id.au |
 | 139.162.208.30 | 4 | 1782003842 | 1797444257 | EU | GB | London | 63949 | 139-162-208-30.ip.linodeusercontent.com |
 | 138.59.18.110 | 4 | 1698437958 | 1797444257 | NA | CR |  | 52423 |  |
 | 138.226.243.223 | 4 | 1796148136 | 1797444257 | EU | NL | Haarlem |  | dedicated.sollutium.com |
@@ -2161,19 +2194,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.71.252.182 | 4 | 1746925449 | 1797444256 | EU | DE |  | 213250 | 182.252.71.109.in-addr.arpa |
 | 109.70.100.9 | 4 | 1698507087 | 1797444256 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.8 | 4 | 1698507087 | 1797444256 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.7 | 4 | 1698507086 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.6 | 4 | 1698437933 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.5 | 4 | 1698437945 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.4 | 4 | 1698437928 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.3 | 4 | 1698437949 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.2 | 4 | 1698437931 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.15 | 4 | 1698507086 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.14 | 4 | 1698507085 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.13 | 4 | 1698507085 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.12 | 4 | 1698507085 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.11 | 4 | 1698507085 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.10 | 4 | 1698507085 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
-| 109.70.100.1 | 4 | 1698437930 | 1797444255 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1797444255 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
 | 109.228.160.190 | 4 | 1741111295 | 1797444255 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1797444254 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
@@ -2391,29 +2414,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 192.42.116.17 | 4 | 1698437996 | 1797444150 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv117.hviv.nl |
 | 192.42.116.16 | 4 | 1698507118 | 1797444150 | EU | NL |  | 1101 | tor-exit.hartvoorinternetvrijheid.nl |
 | 192.42.116.101 | 4 | 1772013865 | 1797444150 | EU | NL |  | 1101 |  |
-| 192.42.116.98 | 4 | 1771963494 | 1797444149 | EU | NL |  | 1101 |  |
-| 192.42.116.97 | 4 | 1771963494 | 1797444149 | EU | NL |  | 1101 |  |
-| 192.42.116.47 | 4 | 1771967051 | 1797444149 | EU | NL |  | 1101 |  |
-| 192.42.116.45 | 4 | 1771967050 | 1797444149 | EU | NL |  | 1101 |  |
-| 192.42.116.100 | 4 | 1772017353 | 1797444149 | EU | NL |  | 1101 |  |
-| 192.42.116.93 | 4 | 1771963493 | 1797444148 | EU | NL |  | 1101 |  |
-| 192.42.116.51 | 4 | 1771967051 | 1797444148 | EU | NL |  | 1101 |  |
-| 192.42.116.49 | 4 | 1771967051 | 1797444148 | EU | NL |  | 1101 |  |
-| 192.42.116.48 | 4 | 1771967051 | 1797444148 | EU | NL |  | 1101 |  |
-| 192.42.116.15 | 4 | 1698437950 | 1797444148 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv115.hviv.nl |
-| 192.42.116.13 | 4 | 1698437985 | 1797444148 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv113.hviv.nl |
-| 192.42.116.102 | 4 | 1771963488 | 1797444148 | EU | NL |  | 1101 |  |
-| 192.42.116.95 | 4 | 1771963493 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.94 | 4 | 1771963493 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.92 | 4 | 1771963493 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.50 | 4 | 1771967051 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.46 | 4 | 1771967051 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.43 | 4 | 1771967050 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.42 | 4 | 1771967050 | 1797444147 | EU | NL |  | 1101 |  |
-| 192.42.116.14 | 4 | 1698437977 | 1797444147 | EU | NL |  | 1101 | this-is-a-tor-exit-node-hviv114.hviv.nl |
-| 192.42.116.99 | 4 | 1771963494 | 1797444146 | EU | NL |  | 1101 |  |
-| 192.42.116.44 | 4 | 1771967050 | 1797444146 | EU | NL |  | 1101 |  |
-| 192.42.116.12 | 4 | 1771956250 | 1797444146 | EU | NL |  | 1101 | hviv-bare.as1101.net |
 | 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Columbia | 7922 |  |
 | 2605:6400:4753:5ba8::5 | 6 | 1783112590 | 1797357854 | NA | US | Las Vegas | 53667 | tor-exit.cubicchaos.net |
 | 2001:5a8:601:17::19:cabc | 6 | 1797184990 | 1797357798 | NA | US | Richmond | 46375 |  |
