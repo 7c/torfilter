@@ -4,7 +4,7 @@ Last seen within 48 hours
 
 Count : 2409
 
-Generated: 2026-12-17T06:00:07.734Z
+Generated: 2026-12-17T07:00:07.522Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -19,7 +19,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 96.27.198.133 | 4 | 1698437977 | 1797444410 | NA | US | Utica | 12083 | d27-96-133-198.evv.wideopenwest.com |
 | 95.216.107.148 | 4 | 1698437985 | 1797444410 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 95.211.239.220 | 4 | 1776877454 | 1797444409 | EU | NL |  | 60781 | hosted-by.euservr.com |
-| 95.143.193.125 | 4 | 1698437940 | 1797444409 | EU | SE |  | 49770 |  |
+| 95.143.193.125 | 4 | 1698437940 | 1797444409 | EU | SE | Vetlanda | 49770 |  |
 | 95.135.208.24 | 4 | 1769652291 | 1797444409 | EU | NL | Amsterdam | 6849 | static.95.135.208.24.deluxhost.net |
 | 95.128.43.164 | 4 | 1698437965 | 1797444409 | EU | FR | Paris | 41653 | exit-1.fr.tor.aquaray.com |
 | 94.72.103.33 | 4 | 1729983829 | 1797444409 | EU | GB | Portsmouth | 41314 | sortie-tor.a-n-o-n-y-m-e.net |
@@ -637,7 +637,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a02:c204:2195:2012::1 | 6 | 1729983784 | 1797444365 | EU | GB | Portsmouth | 51167 |  |
 | 2a02:8010:677e:f9d0:215:5dff:fe01:210c | 6 | 1709522267 | 1797444365 | EU | GB | Sutton | 13037 |  |
 | 2a02:ec0:209:10::4 | 6 | 1698438301 | 1797444365 | EU | FR |  | 41653 | exit-1.fr.tor.aquaray.com |
-| 2a02:898:ab5e:9050::2 | 6 | 1796407504 | 1797444365 | EU | NL | Amsterdam | 8283 | mithlond.ams1.nl.exped.systems |
+| 2a02:898:ab5e:9050::2 | 6 | 1796407504 | 1797444365 | EU | NL |  | 8283 | mithlond.ams1.nl.exped.systems |
 | 2a02:418:6017::148 | 6 | 1698438301 | 1797444364 | EU | CH |  | 29691 | tor3e3.digitale-gesellschaft.ch |
 | 2a02:418:6017::147 | 6 | 1698438300 | 1797444364 | EU | CH |  | 29691 | tor3e1.digitale-gesellschaft.ch |
 | 2a01:ecc0:1000:a100::2 | 6 | 1769349830 | 1797444364 | EU | GB |  |  | vm719078.hosted-by.u1host.com |
@@ -868,7 +868,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2620:7:6003::103 | 6 | 1785434596 | 1797444348 | NA | US |  |  |  |
 | 2620:7:6003::102 | 6 | 1785434596 | 1797444348 | NA | US |  |  |  |
 | 2620:7:6003::101 | 6 | 1785434596 | 1797444348 | NA | US |  |  |  |
-| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1797444348 | NA | US | Midvale | 6315 | this.is.a.tor.node.xmission.com |
+| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1797444348 | NA | US |  | 6315 | this.is.a.tor.node.xmission.com |
 | 2607:f530:9002::19 | 6 | 1754348549 | 1797444348 | NA | CA |  | 10996 |  |
 | 2607:f130:0:1e8:210::beef | 6 | 1790705044 | 1797444348 | NA | US | Los Angeles | 35916 | asylum.corewars.net |
 | 2607:9d00:2000:32e::8266:39b7 | 6 | 1796234629 | 1797444348 | NA | US |  |  |  |
