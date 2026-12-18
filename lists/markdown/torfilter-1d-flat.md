@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 24 hours
 
-Count : 2388
+Count : 2386
 
-Generated: 2026-12-18T14:00:08.735Z
+Generated: 2026-12-18T15:00:07.997Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 24 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2397,6 +2397,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 192.42.116.99 | 4 | 1771963494 | 1797530443 | EU | NL |  | 1101 |  |
 | 192.42.116.44 | 4 | 1771967050 | 1797530443 | EU | NL |  | 1101 |  |
 | 192.42.116.12 | 4 | 1771956250 | 1797530443 | EU | NL |  | 1101 | hviv-bare.as1101.net |
-| 2a14:7c0:1002:1d40:: | 6 | 1794247464 | 1797516188 | EU | RU |  |  | www.cloudwaddie.com |
-| 185.241.208.31 | 4 | 1797357749 | 1797516098 | EU | PL | Warsaw | 210558 | 185.241.208.31.powered.by.rdp.sh |
 
