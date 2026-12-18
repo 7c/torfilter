@@ -4,7 +4,7 @@ Last seen within 168 hours
 
 Count : 2502
 
-Generated: 2026-12-18T06:00:08.164Z
+Generated: 2026-12-18T07:00:08.264Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -54,7 +54,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 91.208.75.156 | 4 | 1698437991 | 1797530729 | EU | RO |  | 6718 |  |
 | 91.208.75.153 | 4 | 1698437969 | 1797530729 | EU | RO |  | 6718 |  |
 | 91.206.26.26 | 4 | 1698437992 | 1797530729 | EU | PL |  | 51290 | tor.httpx.pl |
-| 91.203.144.194 | 4 | 1698437931 | 1797530729 | EU | UA | Kryvyi Rih | 45045 |  |
+| 91.203.144.194 | 4 | 1698437931 | 1797530729 | EU | UA | Boryspil | 45045 |  |
 | 91.132.144.59 | 4 | 1698437951 | 1797530729 | EU | DE | Nuremberg | 197540 | NurembergTor49.quetzalcoatl-relays.org |
 | 91.107.247.114 | 4 | 1797444244 | 1797530729 | EU | DE | Nuremberg | 24940 | static.114.247.107.91.clients.your-server.de |
 | 90.184.10.74 | 4 | 1783868666 | 1797530729 | EU | DK |  |  | x5ab80a4a.customers.hiper-net.dk |
@@ -1457,7 +1457,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 216.73.159.101 | 4 | 1698437977 | 1797530619 | SA | CL | Valdivia | 61138 |  |
 | 216.239.90.19 | 4 | 1698437954 | 1797530619 | NA | CA |  | 10996 | tor-gateway.vif.com |
 | 213.95.55.63 | 4 | 1787421703 | 1797530619 | EU | DE | Düsseldorf | 12337 |  |
-| 213.210.4.3 | 4 | 1792951315 | 1797530619 | AS | TW |  | 8851 |  |
+| 213.210.4.3 | 4 | 1792951315 | 1797530619 | AS | TW | Taipei | 8851 |  |
 | 212.95.50.77 | 4 | 1698437978 | 1797530619 | EU | DE |  | 28753 | hosted-by.leaseweb.com |
 | 212.95.50.243 | 4 | 1782748944 | 1797530619 | EU | DE |  | 28753 |  |
 | 212.86.121.141 | 4 | 1794939114 | 1797530619 | EU | NL | Haarlem | 57960 |  |
@@ -1611,7 +1611,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:1b60:3:221:3132:102::1 | 6 | 1698438264 | 1797530607 | EU | DE |  | 31103 | this-is-a-tor-exit-node---keywebtor1.artikel5ev.de |
 | 2001:1b60:3:221:701:102::1 | 6 | 1728482546 | 1797530607 | EU | DE |  | 31103 | tormachine.keymachine.de |
 | 2001:1b60:2:1:3935:104::1 | 6 | 1698438264 | 1797530607 | EU | DE |  | 31103 |  |
-| 2001:1620:51a1::101 | 6 | 1761411758 | 1797530607 | EU | CH | Menzingen | 13030 |  |
+| 2001:1620:51a1::101 | 6 | 1761411758 | 1797530607 | EU | CH | Uitikon | 13030 |  |
 | 2001:bf0:666::666 | 6 | 1698438264 | 1797530607 | EU | DE |  | 12732 | tor-exit-4.all.de |
 | 2001:bc8:6010:206:ae1f:6bff:fe27:3176 | 6 | 1769731379 | 1797530607 | EU | NL | Haarlem | 12876 | ipv6.rev.poneytelecom.eu |
 | 2001:bc8:6010:202:ae1f:6bff:fe83:9eb8 | 6 | 1775257358 | 1797530607 | EU | NL | Haarlem | 12876 | ipv6.rev.poneytelecom.eu |
@@ -1664,8 +1664,8 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:67c:89c:702:1ce:1ce:babe:1 | 6 | 1698438262 | 1797530603 | EU | DK |  | 210731 | tor-project-exit1.dotsrc.org |
 | 2001:67c:89c:666::1 | 6 | 1698438262 | 1797530603 | EU | DK |  | 210731 | relay-02.torproject.net |
 | 2001:638:301:f732::150 | 6 | 1700589919 | 1797530603 | EU | DE | Fulda | 680 | tor.rz.hs-fulda.de |
-| 2001:620:20d0::24 | 6 | 1698438258 | 1797530603 | EU | CH | Chavannes | 559 | tor5e3.digitale-gesellschaft.ch |
-| 2001:620:20d0::23 | 6 | 1698438258 | 1797530603 | EU | CH | Chavannes | 559 | tor5e1.digitale-gesellschaft.ch |
+| 2001:620:20d0::24 | 6 | 1698438258 | 1797530603 | EU | CH | Lucerne | 559 | tor5e3.digitale-gesellschaft.ch |
+| 2001:620:20d0::23 | 6 | 1698438258 | 1797530603 | EU | CH | Lucerne | 559 | tor5e1.digitale-gesellschaft.ch |
 | 2001:5a8:601:17::1a:314a | 6 | 1797516083 | 1797530603 | NA | US | Richmond | 46375 |  |
 | 200.122.181.2 | 4 | 1698437975 | 1797530603 | NA | CR | San José | 3790 |  |
 | 2.56.119.122 | 4 | 1795456928 | 1797530603 | EU | SE | Stockholm | 35913 |  |
@@ -2504,7 +2504,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 107.189.8.181 | 4 | 1698437934 | 1797098513 | EU | LU | Luxembourg | 53667 | tor-exit-2.aa78i2efsewr0neeknk.xyz |
 | 45.141.119.233 | 4 | 1788026505 | 1797098499 | EU | NL | Amsterdam | 135343 | lain.45.141.119.233.aluy.net |
 | 198.167.206.247 | 4 | 1706184359 | 1797098499 | EU | SE |  | 39287 | c6a7cef7.vpn.njalla.net |
-| 2a01:4f9:6b:492f::2 | 6 | 1796407503 | 1797012254 | EU | DE |  | 24940 |  |
+| 2a01:4f9:6b:492f::2 | 6 | 1796407503 | 1797012254 | EU | FI | Helsinki | 24940 |  |
 | 2001:41d0:801:2000::a036 | 6 | 1796234581 | 1797012188 | EU | GB | Brentford | 16276 | vps-c3c409ee.vps.ovh.net |
 | 37.48.70.156 | 4 | 1698437982 | 1797012134 | EU | NL | Amsterdam | 60781 |  |
 | 66.252.54.34 | 4 | 1793815336 | 1797012132 | NA | US | South Portland | 11847 | 66-252-54-34.static.me-south.gonetspeed.com |
