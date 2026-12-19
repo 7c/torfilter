@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 48 hours
 
-Count : 2395
+Count : 2393
 
-Generated: 2026-12-19T14:00:07.645Z
+Generated: 2026-12-19T15:00:08.142Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2404,6 +2404,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.246.130.62 | 4 | 1790359327 | 1797530525 | EU | SE | Stockholm | 42237 | fineportraitsinoil.com |
 | 198.167.206.236 | 4 | 1708517054 | 1797530503 | EU | SE |  | 39287 | c6a7ceec.vpn.njalla.net |
 | 205.185.121.164 | 4 | 1783051360 | 1797530495 | NA | US | Las Vegas | 53667 | tor-exit.cubicchaos.net |
-| 2a14:7c0:1002:1d40:: | 6 | 1794247464 | 1797516188 | EU | RU |  |  | www.cloudwaddie.com |
-| 185.241.208.31 | 4 | 1797357749 | 1797516098 | EU | PL | Warsaw | 210558 | 185.241.208.31.powered.by.rdp.sh |
 
