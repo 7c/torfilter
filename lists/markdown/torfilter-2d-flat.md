@@ -4,7 +4,7 @@ Last seen within 48 hours
 
 Count : 2394
 
-Generated: 2026-12-22T06:00:09.125Z
+Generated: 2026-12-22T07:00:06.460Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -19,7 +19,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 96.27.198.133 | 4 | 1698437977 | 1797876322 | NA | US | Utica | 12083 | d27-96-133-198.evv.wideopenwest.com |
 | 95.211.239.220 | 4 | 1776877454 | 1797876322 | EU | NL |  | 60781 | hosted-by.euservr.com |
 | 95.211.130.240 | 4 | 1797616938 | 1797876322 | EU | NL |  | 60781 |  |
-| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE | Vetlanda | 49770 |  |
+| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE |  | 49770 |  |
 | 95.135.208.24 | 4 | 1769652291 | 1797876322 | EU | NL | Amsterdam | 6849 | static.95.135.208.24.deluxhost.net |
 | 95.128.43.164 | 4 | 1698437965 | 1797876322 | EU | FR | Paris | 41653 | exit-1.fr.tor.aquaray.com |
 | 94.72.103.33 | 4 | 1729983829 | 1797876322 | EU | GB | Portsmouth | 41314 | sortie-tor.a-n-o-n-y-m-e.net |
@@ -2194,7 +2194,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1797876159 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE | Älvängen | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1797876159 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1797876158 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.7.186 | 4 | 1790877739 | 1797876158 | EU | LU | Luxembourg | 53667 | ch.tor-exit.org |
@@ -2403,6 +2403,6 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 194.53.137.102 | 4 | 1753563725 | 1797789731 | EU | ES | Madrid | 9009 |  |
 | 95.216.107.148 | 4 | 1698437985 | 1797789726 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 185.217.2.241 | 4 | 1793988121 | 1797789721 | EU | SE | Stockholm | 42237 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 82.221.131.71 | 4 | 1698437971 | 1797789660 | EU | IS |  | 50613 |  |
 

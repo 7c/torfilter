@@ -4,7 +4,7 @@ Last seen within 168 hours
 
 Count : 2461
 
-Generated: 2026-12-22T06:00:09.125Z
+Generated: 2026-12-22T07:00:06.460Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -19,7 +19,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 96.27.198.133 | 4 | 1698437977 | 1797876322 | NA | US | Utica | 12083 | d27-96-133-198.evv.wideopenwest.com |
 | 95.211.239.220 | 4 | 1776877454 | 1797876322 | EU | NL |  | 60781 | hosted-by.euservr.com |
 | 95.211.130.240 | 4 | 1797616938 | 1797876322 | EU | NL |  | 60781 |  |
-| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE | Vetlanda | 49770 |  |
+| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE |  | 49770 |  |
 | 95.135.208.24 | 4 | 1769652291 | 1797876322 | EU | NL | Amsterdam | 6849 | static.95.135.208.24.deluxhost.net |
 | 95.128.43.164 | 4 | 1698437965 | 1797876322 | EU | FR | Paris | 41653 | exit-1.fr.tor.aquaray.com |
 | 94.72.103.33 | 4 | 1729983829 | 1797876322 | EU | GB | Portsmouth | 41314 | sortie-tor.a-n-o-n-y-m-e.net |
@@ -2194,7 +2194,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1797876159 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE | Älvängen | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1797876159 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1797876158 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.7.186 | 4 | 1790877739 | 1797876158 | EU | LU | Luxembourg | 53667 | ch.tor-exit.org |
@@ -2403,7 +2403,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 194.53.137.102 | 4 | 1753563725 | 1797789731 | EU | ES | Madrid | 9009 |  |
 | 95.216.107.148 | 4 | 1698437985 | 1797789726 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 185.217.2.241 | 4 | 1793988121 | 1797789721 | EU | SE | Stockholm | 42237 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 82.221.131.71 | 4 | 1698437971 | 1797789660 | EU | IS |  | 50613 |  |
 | 2a0e:bfc2:0:1b::1 | 6 | 1780013023 | 1797703494 | EU | HU | Nyíregyháza | 211619 |  |
 | 154.38.167.28 | 4 | 1796580190 | 1797703331 | NA | US | St Louis | 40021 | vmi2168060.contaboserver.net |
@@ -2423,7 +2423,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:5a8:601:17::1a:314a | 6 | 1797516083 | 1797530603 | NA | US | Richmond | 46375 |  |
 | 134.209.157.140 | 4 | 1791914723 | 1797530563 | AS | IN | Bengaluru | 14061 |  |
 | 185.225.69.214 | 4 | 1786212105 | 1797530540 | EU | HU | Budapest | 30836 |  |
-| 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Point Pleasant Beach | 7922 |  |
+| 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Columbia | 7922 |  |
 | 185.246.130.62 | 4 | 1790359327 | 1797530525 | EU | SE | Stockholm | 42237 | fineportraitsinoil.com |
 | 198.167.206.236 | 4 | 1708517054 | 1797530503 | EU | SE |  | 39287 | c6a7ceec.vpn.njalla.net |
 | 2a14:7c0:1002:1d40:: | 6 | 1794247464 | 1797516188 | EU | RU |  |  | www.cloudwaddie.com |
@@ -2467,7 +2467,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.164 | 4 | 1704110934 | 1797444201 | EU | SE |  | 39287 | c6a7cea4.vpn.njalla.net |
 | 51.15.18.73 | 4 | 1775257447 | 1797444200 | EU | NL | Haarlem | 12876 | 51-15-18-73.rev.poneytelecom.eu |
 | 37.221.208.71 | 4 | 1740207794 | 1797444158 | EU | HU |  | 41075 | torexitspeakfreely.com |
-| 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Point Pleasant Beach | 7922 |  |
+| 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Columbia | 7922 |  |
 | 2001:5a8:601:17::19:cabc | 6 | 1797184990 | 1797357798 | NA | US | Richmond | 46375 |  |
 | 216.9.225.157 | 4 | 1767182589 | 1797357738 | NA | US |  | 208287 | static-216-9-225-157.whitelabelservices.us |
 | 45.63.59.217 | 4 | 1793124724 | 1797357724 | NA | US | Los Angeles | 20473 |  |

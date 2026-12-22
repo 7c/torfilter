@@ -4,7 +4,7 @@ Last seen within 744 hours
 
 Count : 2703
 
-Generated: 2026-12-22T06:00:09.125Z
+Generated: 2026-12-22T07:00:06.460Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 744 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -19,7 +19,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 96.27.198.133 | 4 | 1698437977 | 1797876322 | NA | US | Utica | 12083 | d27-96-133-198.evv.wideopenwest.com |
 | 95.211.239.220 | 4 | 1776877454 | 1797876322 | EU | NL |  | 60781 | hosted-by.euservr.com |
 | 95.211.130.240 | 4 | 1797616938 | 1797876322 | EU | NL |  | 60781 |  |
-| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE | Vetlanda | 49770 |  |
+| 95.143.193.125 | 4 | 1698437940 | 1797876322 | EU | SE |  | 49770 |  |
 | 95.135.208.24 | 4 | 1769652291 | 1797876322 | EU | NL | Amsterdam | 6849 | static.95.135.208.24.deluxhost.net |
 | 95.128.43.164 | 4 | 1698437965 | 1797876322 | EU | FR | Paris | 41653 | exit-1.fr.tor.aquaray.com |
 | 94.72.103.33 | 4 | 1729983829 | 1797876322 | EU | GB | Portsmouth | 41314 | sortie-tor.a-n-o-n-y-m-e.net |
@@ -2194,7 +2194,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1797876159 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1797876159 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1797876159 | EU | SE | Älvängen | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1797876159 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1797876158 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.7.186 | 4 | 1790877739 | 1797876158 | EU | LU | Luxembourg | 53667 | ch.tor-exit.org |
@@ -2403,7 +2403,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 194.53.137.102 | 4 | 1753563725 | 1797789731 | EU | ES | Madrid | 9009 |  |
 | 95.216.107.148 | 4 | 1698437985 | 1797789726 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 185.217.2.241 | 4 | 1793988121 | 1797789721 | EU | SE | Stockholm | 42237 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 82.221.131.71 | 4 | 1698437971 | 1797789660 | EU | IS |  | 50613 |  |
 | 2a0e:bfc2:0:1b::1 | 6 | 1780013023 | 1797703494 | EU | HU | Nyíregyháza | 211619 |  |
 | 154.38.167.28 | 4 | 1796580190 | 1797703331 | NA | US | St Louis | 40021 | vmi2168060.contaboserver.net |
@@ -2423,7 +2423,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2001:5a8:601:17::1a:314a | 6 | 1797516083 | 1797530603 | NA | US | Richmond | 46375 |  |
 | 134.209.157.140 | 4 | 1791914723 | 1797530563 | AS | IN | Bengaluru | 14061 |  |
 | 185.225.69.214 | 4 | 1786212105 | 1797530540 | EU | HU | Budapest | 30836 |  |
-| 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Point Pleasant Beach | 7922 |  |
+| 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Columbia | 7922 |  |
 | 185.246.130.62 | 4 | 1790359327 | 1797530525 | EU | SE | Stockholm | 42237 | fineportraitsinoil.com |
 | 198.167.206.236 | 4 | 1708517054 | 1797530503 | EU | SE |  | 39287 | c6a7ceec.vpn.njalla.net |
 | 2a14:7c0:1002:1d40:: | 6 | 1794247464 | 1797516188 | EU | RU |  |  | www.cloudwaddie.com |
@@ -2467,7 +2467,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.164 | 4 | 1704110934 | 1797444201 | EU | SE |  | 39287 | c6a7cea4.vpn.njalla.net |
 | 51.15.18.73 | 4 | 1775257447 | 1797444200 | EU | NL | Haarlem | 12876 | 51-15-18-73.rev.poneytelecom.eu |
 | 37.221.208.71 | 4 | 1740207794 | 1797444158 | EU | HU |  | 41075 | torexitspeakfreely.com |
-| 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Point Pleasant Beach | 7922 |  |
+| 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Columbia | 7922 |  |
 | 2001:5a8:601:17::19:cabc | 6 | 1797184990 | 1797357798 | NA | US | Richmond | 46375 |  |
 | 216.9.225.157 | 4 | 1767182589 | 1797357738 | NA | US |  | 208287 | static-216-9-225-157.whitelabelservices.us |
 | 45.63.59.217 | 4 | 1793124724 | 1797357724 | NA | US | Los Angeles | 20473 |  |
@@ -2551,7 +2551,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 5.44.252.164 | 4 | 1780841024 | 1796925678 | EU | UA |  | 3236 | mail.kars.zip |
 | 2a0e:bfc7::1609:f058:1cbd:226e | 6 | 1796321074 | 1796839472 | EU | BG | Sofia | 211619 |  |
 | 2a00:1dc0:caff:cc::ba58 | 6 | 1794333846 | 1796839448 | EU | MD |  | 43289 |  |
-| 2001:9b0:25f:f000::20e | 6 | 1793383361 | 1796839384 | EU | SE | Mölnlycke | 8473 |  |
+| 2001:9b0:25f:f000::20e | 6 | 1793383361 | 1796839384 | EU | SE | Lilla Edet | 8473 |  |
 | 141.11.139.101 | 4 | 1792951315 | 1796839333 | AS | JP | Tokyo | 51847 |  |
 | 62.83.136.213 | 4 | 1795716125 | 1796839328 | EU | DE | Nuremberg | 12430 | v2202611421174567138.luckysrv.de |
 | 62.83.138.149 | 4 | 1795716125 | 1796839327 | EU | DE | Nuremberg | 12430 | v2202611421174567137.powersrv.de |
@@ -2586,7 +2586,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 85.214.100.39 | 4 | 1788026665 | 1796493899 | EU | DE |  | 6724 | h2174842.stratoserver.net |
 | 2a0e:7d43:0:ca::1 | 6 | 1794247460 | 1796493878 | EU | CH |  |  |  |
 | 2a0e:7d43:0:38::1 | 6 | 1794247460 | 1796493878 | EU | CH |  |  | gancrazus.giize.com |
-| 2a02:6f8:2020:206:b::235 | 6 | 1796493855 | 1796493855 | EU | RO |  | 39287 | c6a7ceeb.vpn.njalla.net |
+| 2a02:6f8:2020:206:b::235 | 6 | 1796493855 | 1796493855 | EU | GB |  | 39287 | c6a7ceeb.vpn.njalla.net |
 | 2a01:238:437e:cb00:aefa:d0c8:6925:2942 | 6 | 1788026618 | 1796493854 | EU | DE |  | 6724 |  |
 | 159.195.137.114 | 4 | 1782320507 | 1796493730 | EU | DE | Nuremberg |  | torbaconexit.rathhansen.com |
 | 151.242.242.39 | 4 | 1791136945 | 1796493714 | SA | CL | Santiago | 31549 |  |
@@ -2674,7 +2674,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2401:c080:1000:1d05:5400:5ff:fede:970f | 6 | 1772776964 | 1795370603 | AS | JP | Minamishinagawa | 20473 |  |
 | 103.163.138.8 | 4 | 1795284130 | 1795370525 | AS | ID |  | 55688 | ns2.jagoanhosting.com |
 | 45.66.35.122 | 4 | 1793988121 | 1795370514 | EU | NL | Amsterdam | 47482 | deb.bsdshell.sh |
-| 144.6.236.131 | 4 | 1782097305 | 1795370509 | OC | AU | Marsden Park | 4764 |  |
+| 144.6.236.131 | 4 | 1782097305 | 1795370509 | OC | AU | Kyogle | 4764 |  |
 | 198.167.206.224 | 4 | 1705925363 | 1795370490 | EU | SE |  | 39287 | c6a7cee0.vpn.njalla.net |
 | 2a0e:bfc7:100:2b::eb48 | 6 | 1780365828 | 1795284267 | EU | NL | Meppel | 211619 |  |
 | 2a09:3f00:1001:e151:: | 6 | 1795284250 | 1795284250 | EU | DE |  |  |  |
