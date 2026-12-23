@@ -4,7 +4,7 @@ Last seen within 168 hours
 
 Count : 2471
 
-Generated: 2026-12-23T06:00:08.368Z
+Generated: 2026-12-23T07:00:08.069Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -646,7 +646,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a02:418:6017::147 | 6 | 1698438300 | 1797962673 | EU | CH |  | 29691 | tor3e1.digitale-gesellschaft.ch |
 | 2a01:ecc0:1000:a100::2 | 6 | 1769349830 | 1797962673 | EU | GB |  |  | vm719078.hosted-by.u1host.com |
 | 2a01:e940:0:249::1 | 6 | 1797185061 | 1797962673 | NA | CA |  |  |  |
-| 2a01:e5c0:6241::2 | 6 | 1795457043 | 1797962673 | EU | SE | Stockholm |  |  |
+| 2a01:e5c0:6241::2 | 6 | 1795457043 | 1797962673 | EU | RU |  |  |  |
 | 2a01:7e00::f03c:94ff:fecc:b297 | 6 | 1706908198 | 1797962673 | EU | GB | London | 63949 |  |
 | 2a01:7e00::f03c:91ff:fe78:b382 | 6 | 1698438300 | 1797962673 | EU | GB | London | 63949 | golosa.info |
 | 2a01:7e00::2000:e4ff:fe2b:a90a | 6 | 1753718563 | 1797962673 | EU | GB | London | 63949 |  |
