@@ -4,7 +4,7 @@ Last seen within 24 hours
 
 Count : 2393
 
-Generated: 2026-12-24T06:00:07.733Z
+Generated: 2026-12-24T07:00:07.807Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 24 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -27,7 +27,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 94.230.208.148 | 4 | 1698437965 | 1798049126 | EU | CH | Zurich | 29691 | tor3e3.digitale-gesellschaft.ch |
 | 94.230.208.147 | 4 | 1698437962 | 1798049126 | EU | CH | Zurich | 29691 | tor3e1.digitale-gesellschaft.ch |
 | 94.23.204.164 | 4 | 1781060643 | 1798049126 | EU | FR |  | 16276 | ns3040214.ip-94-23-204.eu |
-| 94.183.167.67 | 4 | 1796580190 | 1798049126 | AS | AE |  | 31549 |  |
+| 94.183.167.67 | 4 | 1796580190 | 1798049126 | EU | PL | Warsaw | 31549 |  |
 | 94.16.121.91 | 4 | 1698437942 | 1798049126 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---9.artikel5ev.de |
 | 94.16.115.121 | 4 | 1725235399 | 1798049126 | EU | DE | Nuremberg | 197540 | tor-exit.okade.pro |
 | 94.156.152.2 | 4 | 1792173718 | 1798049126 | EU | BG |  | 8100 |  |
@@ -2197,7 +2197,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.70.100.10 | 4 | 1698507085 | 1798048959 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.70.100.1 | 4 | 1698437930 | 1798048959 | EU | AT |  | 208323 | tor-exit-anonymizer.appliedprivacy.net |
 | 109.237.27.11 | 4 | 1753718493 | 1798048959 | EU | GB | London | 63949 | 109-237-27-11.ip.linodeusercontent.com |
-| 109.228.160.190 | 4 | 1741111295 | 1798048959 | EU | SE | Älvängen | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1798048959 | EU | SE | Bohus | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1798048959 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1798048958 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.7.186 | 4 | 1790877739 | 1798048958 | EU | LU | Luxembourg | 53667 | ch.tor-exit.org |
