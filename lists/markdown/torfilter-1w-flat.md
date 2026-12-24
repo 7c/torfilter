@@ -2,9 +2,9 @@
 # TORFilter
 Last seen within 168 hours
 
-Count : 2436
+Count : 2434
 
-Generated: 2026-12-24T14:00:07.397Z
+Generated: 2026-12-24T15:00:07.151Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -2445,6 +2445,4 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.225.69.214 | 4 | 1786212105 | 1797530540 | EU | HU | Budapest | 30836 |  |
 | 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Columbia | 7922 |  |
 | 198.167.206.236 | 4 | 1708517054 | 1797530503 | EU | SE |  | 39287 | c6a7ceec.vpn.njalla.net |
-| 2a14:7c0:1002:1d40:: | 6 | 1794247464 | 1797516188 | EU | RU |  |  | www.cloudwaddie.com |
-| 185.241.208.31 | 4 | 1797357749 | 1797516098 | EU | PL | Warsaw | 210558 | 185.241.208.31.powered.by.rdp.sh |
 
