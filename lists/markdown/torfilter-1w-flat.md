@@ -4,7 +4,7 @@ Last seen within 168 hours
 
 Count : 2435
 
-Generated: 2026-12-25T06:00:06.366Z
+Generated: 2026-12-25T07:00:07.392Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 168 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -19,7 +19,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 96.27.198.133 | 4 | 1698437977 | 1798135511 | NA | US | Utica | 12083 | d27-96-133-198.evv.wideopenwest.com |
 | 95.211.239.220 | 4 | 1776877454 | 1798135510 | EU | NL |  | 60781 | hosted-by.euservr.com |
 | 95.135.208.24 | 4 | 1769652291 | 1798135510 | EU | NL | Amsterdam | 6849 | static.95.135.208.24.deluxhost.net |
-| 95.128.43.164 | 4 | 1698437965 | 1798135510 | EU | FR | Paris | 41653 | exit-1.fr.tor.aquaray.com |
+| 95.128.43.164 | 4 | 1698437965 | 1798135510 | EU | FR |  | 41653 | exit-1.fr.tor.aquaray.com |
 | 94.72.103.33 | 4 | 1729983829 | 1798135510 | EU | GB | Portsmouth | 41314 | sortie-tor.a-n-o-n-y-m-e.net |
 | 94.249.177.104 | 4 | 1796061736 | 1798135510 | EU | DE | Berlin | 12586 | threatoff.eu |
 | 94.230.208.148 | 4 | 1698437965 | 1798135510 | EU | CH | Zurich | 29691 | tor3e3.digitale-gesellschaft.ch |
