@@ -4,7 +4,7 @@ Last seen within 48 hours
 
 Count : 2395
 
-Generated: 2026-12-26T06:00:07.209Z
+Generated: 2026-12-26T07:00:07.154Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 48 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -342,7 +342,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a0e:1d80:13:c999::1 | 6 | 1769130818 | 1798221881 | EU | RO |  | 9009 |  |
 | 2a0e:1d80:13:51e8::1 | 6 | 1740528201 | 1798221881 | EU | RO |  | 9009 |  |
 | 2a0d:c2c0:1:4::2 | 6 | 1698438318 | 1798221881 | EU | DE |  | 44592 |  |
-| 2a0d:bbc7::f816:3eff:feef:f6be | 6 | 1782507805 | 1798221881 | NA | US |  |  | toricecreamexit.rathhansen.com |
+| 2a0d:bbc7::f816:3eff:feef:f6be | 6 | 1782507805 | 1798221881 | EU | SE |  |  | toricecreamexit.rathhansen.com |
 | 2a0c:e300:b:b::b | 6 | 1752523400 | 1798221881 | EU | FR |  | 198985 | elenagb.nos-oignons.net |
 | 2a0c:6a41:c13:1337::107 | 6 | 1747339434 | 1798221881 | EU | DE |  | 30823 |  |
 | 2a0c:5cc0:1:1::293c:1518 | 6 | 1717664571 | 1798221881 | EU | CY | Limassol | 197648 |  |
@@ -1776,7 +1776,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.235.146.29 | 4 | 1698437952 | 1798221774 | EU | FR |  | 39405 |  |
 | 185.233.100.23 | 4 | 1698437957 | 1798221774 | EU | FR |  | 198985 | elenagb.nos-oignons.net |
 | 185.231.33.38 | 4 | 1757844129 | 1798221774 | AF | SC |  |  |  |
-| 185.231.101.53 | 4 | 1785780108 | 1798221774 | EU | SE | Stockholm | 30893 |  |
+| 185.231.101.53 | 4 | 1785780108 | 1798221774 | EU | SE |  | 30893 |  |
 | 185.227.68.78 | 4 | 1698437932 | 1798221774 | EU | FI | Helsinki | 206804 |  |
 | 185.227.134.106 | 4 | 1698437965 | 1798221774 | NA | US | Seattle | 141995 | vmi1262847.contaboserver.net |
 | 185.225.69.232 | 4 | 1698438001 | 1798221774 | EU | HU | Budapest | 30836 |  |
@@ -1950,9 +1950,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798221761 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798221761 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798221761 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798221761 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798221760 | EU | SE |  | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798221760 | EU | SE |  | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798221761 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798221760 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798221760 | EU | SE | Stockholm | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798221760 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798221760 | EU | DE |  |  | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798221760 | EU | DE |  |  |  |
