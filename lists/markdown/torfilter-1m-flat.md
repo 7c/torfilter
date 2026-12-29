@@ -4,7 +4,7 @@ Last seen within 744 hours
 
 Count : 2670
 
-Generated: 2026-12-29T06:00:07.694Z
+Generated: 2026-12-29T07:00:06.835Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 744 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -1951,9 +1951,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798480962 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798480961 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798480961 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798480961 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798480961 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798480961 | EU | SE | Stockholm | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798480961 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798480961 | EU | SE |  | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798480961 | EU | SE |  | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798480961 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798480961 | EU | DE |  |  | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798480961 | EU | DE |  |  |  |
@@ -2454,12 +2454,12 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.135 | 4 | 1713528128 | 1797876105 | EU | SE |  | 39287 | c6a7ce87.vpn.njalla.net |
 | 2605:6400:4753:5ba8::5 | 6 | 1783112590 | 1797789847 | NA | US | Las Vegas | 53667 | tor-exit.cubicchaos.net |
 | 240d:c000:f001:e100:8e26:2d02:1878:: | 6 | 1795543402 | 1797789828 | AS | SG |  |  |  |
-| 76.191.162.104 | 4 | 1797616938 | 1797789743 | NA | US | El Cerrito | 7065 | 76-191-162-104.fiber.dynamic.sonic.net |
+| 76.191.162.104 | 4 | 1797616938 | 1797789743 | NA | US | Richmond | 7065 | 76-191-162-104.fiber.dynamic.sonic.net |
 | 67.219.109.141 | 4 | 1699403402 | 1797789731 | OC | AU | Melbourne | 20473 | tor-exit-au-42.project-privacy.com.au |
 | 194.53.137.102 | 4 | 1753563725 | 1797789731 | EU | ES | Madrid | 9009 |  |
 | 95.216.107.148 | 4 | 1698437985 | 1797789726 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 185.217.2.241 | 4 | 1793988121 | 1797789721 | EU | SE | Stockholm | 42237 |  |
-| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | El Cerrito | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
+| 142.254.112.221 | 4 | 1794679909 | 1797789720 | NA | US | Richmond | 46375 | 142-254-112-221.fiber.dynamic.sonic.net |
 | 2a0e:bfc2:0:1b::1 | 6 | 1780013023 | 1797703494 | EU | HU | Nyíregyháza | 211619 |  |
 | 154.38.167.28 | 4 | 1796580190 | 1797703331 | NA | US | St Louis | 40021 | vmi2168060.contaboserver.net |
 | 198.167.206.205 | 4 | 1699093442 | 1797703298 | EU | SE |  | 39287 | c6a7cecd.vpn.njalla.net |

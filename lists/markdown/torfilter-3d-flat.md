@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2399
 
-Generated: 2026-12-29T06:00:07.694Z
+Generated: 2026-12-29T07:00:06.835Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -1951,9 +1951,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798480962 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798480961 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798480961 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798480961 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798480961 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798480961 | EU | SE | Stockholm | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798480961 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798480961 | EU | SE |  | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798480961 | EU | SE |  | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798480961 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798480961 | EU | DE |  |  | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798480961 | EU | DE |  |  |  |
