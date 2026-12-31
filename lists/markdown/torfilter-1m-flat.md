@@ -4,7 +4,7 @@ Last seen within 744 hours
 
 Count : 2701
 
-Generated: 2026-12-31T06:00:06.495Z
+Generated: 2026-12-31T07:00:07.338Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 744 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -1964,9 +1964,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798653763 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798653763 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798653763 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798653763 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798653763 | EU | SE |  | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798653763 | EU | SE |  | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798653763 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798653763 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798653763 | EU | SE | Stockholm | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798653763 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798653763 | EU | DE |  | 211507 | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798653763 | EU | DE |  | 211507 |  |
@@ -2205,7 +2205,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 109.234.74.195 | 4 | 1798653745 | 1798653745 | EU | NL | Amsterdam | 211507 | lain.109.234.74.195.aluy.net |
 | 109.234.74.151 | 4 | 1798653745 | 1798653745 | EU | NL | Amsterdam | 211507 | lain.109.234.74.151.aluy.net |
 | 109.234.74.119 | 4 | 1798653734 | 1798653745 | EU | NL | Amsterdam | 211507 | lain.109.234.74.119.aluy.net |
-| 109.228.160.190 | 4 | 1741111295 | 1798653745 | EU | SE | Bohus | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
+| 109.228.160.190 | 4 | 1741111295 | 1798653745 | EU | SE |  | 8473 | h-109-228-160-190.A444.priv.bahnhof.se |
 | 109.169.33.163 | 4 | 1698437997 | 1798653745 | EU | GB |  | 20860 | tor-exit-readme.hands.com |
 | 108.61.189.136 | 4 | 1698437968 | 1798653745 | EU | NL | Amsterdam | 20473 | 108.61.189.136.vultrusercontent.com |
 | 107.189.7.186 | 4 | 1790877739 | 1798653745 | EU | LU | Luxembourg | 53667 | ch.tor-exit.org |
@@ -2666,7 +2666,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.235 | 4 | 1700654714 | 1796667173 | EU | SE |  | 39287 | c6a7ceeb.vpn.njalla.net |
 | 2001:5a8:601:17::16:8654 | 6 | 1795025625 | 1796580237 | NA | US | Richmond | 46375 |  |
 | 193.32.162.86 | 4 | 1777870945 | 1796580235 | EU | RO |  | 47890 |  |
-| 137.220.120.168 | 4 | 1794939114 | 1796580179 | EU | GB | Leeds | 56478 | 137.220.120.168.bcube.co.uk |
+| 137.220.120.168 | 4 | 1794939114 | 1796580179 | EU | GB | Manchester | 56478 | 137.220.120.168.bcube.co.uk |
 | 162.208.125.10 | 4 | 1794421712 | 1796580176 | NA | US |  | 400587 | 162.208.125.10.static.ryamer.net |
 | 82.163.7.222 | 4 | 1794247323 | 1796580175 | EU | CH | Gland | 213929 |  |
 | 82.163.7.220 | 4 | 1794247323 | 1796580175 | EU | CH | Gland | 213929 |  |
