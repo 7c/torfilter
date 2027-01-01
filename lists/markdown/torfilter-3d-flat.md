@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2423
 
-Generated: 2027-01-01T06:00:07.370Z
+Generated: 2027-01-01T07:00:06.222Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -876,7 +876,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2620:7:6003::103 | 6 | 1785434596 | 1798740802 | NA | US |  | 62744 |  |
 | 2620:7:6003::102 | 6 | 1785434596 | 1798740801 | NA | US |  | 62744 |  |
 | 2620:7:6003::101 | 6 | 1785434596 | 1798740801 | NA | US |  | 62744 |  |
-| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1798740801 | NA | US |  | 6315 | this.is.a.tor.node.xmission.com |
+| 2607:fa18:3:beef:f001:c0de:feed:ba5e | 6 | 1742112163 | 1798740801 | NA | US | Midvale | 6315 | this.is.a.tor.node.xmission.com |
 | 2607:f530:9002::19 | 6 | 1754348549 | 1798740801 | NA | CA |  | 10996 |  |
 | 2607:f130:0:1e8:210::beef | 6 | 1790705044 | 1798740801 | NA | US | Los Angeles | 35916 | asylum.corewars.net |
 | 2607:9d00:2000:32e::8266:39b7 | 6 | 1796234629 | 1798740801 | NA | US |  | 36352 |  |
@@ -1960,9 +1960,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798740724 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798740724 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798740724 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798740724 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798740724 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798740724 | EU | SE | Stockholm | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798740724 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798740724 | EU | SE |  | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798740724 | EU | SE |  | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798740723 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798740723 | EU | DE |  | 211507 | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798740723 | EU | DE |  | 211507 |  |
