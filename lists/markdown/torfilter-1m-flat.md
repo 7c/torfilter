@@ -4,7 +4,7 @@ Last seen within 744 hours
 
 Count : 2696
 
-Generated: 2027-01-02T06:00:06.726Z
+Generated: 2027-01-02T07:00:08.151Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 744 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -79,7 +79,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 84.239.46.144 | 4 | 1698437938 | 1798826708 | EU | RO |  | 201308 |  |
 | 84.19.182.20 | 4 | 1698492505 | 1798826708 | EU | DE |  | 31103 | km21001-02.keymachine.de |
 | 84.16.224.227 | 4 | 1700026403 | 1798826708 | EU | DE |  | 28753 |  |
-| 82.71.108.163 | 4 | 1788026665 | 1798826708 | EU | GB | Norwich | 13037 | tor-exit.cellarnet.co.uk |
+| 82.71.108.163 | 4 | 1788026665 | 1798826708 | EU | GB | Uxbridge | 13037 | tor-exit.cellarnet.co.uk |
 | 82.47.1.157 | 4 | 1797962718 | 1798826708 | EU | FR | Paris | 50049 |  |
 | 82.39.155.191 | 4 | 1794679922 | 1798826707 | EU | SE | Kista | 207295 | 82.39.155.191.se.akhtar.tech |
 | 82.221.139.190 | 4 | 1698438009 | 1798826707 | EU | IS |  | 50613 | tor-and-gnunet-readme.ageinghacker.net |
@@ -106,7 +106,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 77.48.28.204 | 4 | 1698437945 | 1798826706 | EU | CZ | Brno | 16019 | 204.28.48.77.finalhosting.cz |
 | 77.48.28.193 | 4 | 1698438003 | 1798826706 | EU | CZ | Brno | 16019 | 193.28.48.77.finalhosting.cz |
 | 74.208.77.132 | 4 | 1762301038 | 1798826706 | NA | US |  | 8560 | pikamon.net |
-| 69.163.77.166 | 4 | 1770613480 | 1798826706 | NA | US | Santaquin | 36103 | tor-relay-1.toodenwable.net |
+| 69.163.77.166 | 4 | 1770613480 | 1798826706 | NA | US | Pleasant Grove | 36103 | tor-relay-1.toodenwable.net |
 | 69.12.83.6 | 4 | 1783281907 | 1798826706 | NA | US |  | 36352 |  |
 | 69.12.83.3 | 4 | 1782835422 | 1798826705 | NA | US |  | 36352 |  |
 | 69.12.83.253 | 4 | 1795025580 | 1798826705 | NA | US |  | 36352 |  |
@@ -365,21 +365,21 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a0c:5700:3133:507:9e7b:4fff:fe4d:4813 | 6 | 1766207036 | 1798826687 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:5700:dc2:111:f21f:afff:fecf:d183 | 6 | 1785780236 | 1798826686 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:4d00:2:8::2 | 6 | 1757854999 | 1798826686 | AF | SC |  | 211720 | onion.xor.sc |
-| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
 | 2a0b:f4c2:2::63 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-63.for-privacy.net |
 | 2a0b:f4c2:2::62 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-62.for-privacy.net |
 | 2a0b:f4c2:2::61 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-61.for-privacy.net |
@@ -1979,9 +1979,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798826568 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798826568 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798826568 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798826568 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798826568 | EU | SE |  | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798826568 | EU | SE |  | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798826568 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798826568 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798826568 | EU | SE | Stockholm | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798826568 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798826568 | EU | DE |  | 211507 | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798826568 | EU | DE |  | 211507 |  |
@@ -2522,13 +2522,13 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 204.194.29.4 | 4 | 1698437964 | 1797703256 | NA | US |  | 9 | TOR-EXIT.CYLAB.CMU.EDU |
 | 2a01:4f9:2b:75d::124:148 | 6 | 1698438300 | 1797617063 | EU | FI | Helsinki | 24940 | sexytiem.internationalconspiracy.org |
 | 2001:67c:e60:c0c:192:42:116:107 | 6 | 1777564960 | 1797616990 | EU | NL |  | 215125 |  |
-| 2001:5a8:601:17::1a:6ede | 6 | 1797616988 | 1797616988 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::1a:6ede | 6 | 1797616988 | 1797616988 | NA | US | Oakland | 46375 |  |
 | 94.156.152.8 | 4 | 1759658634 | 1797616937 | EU | BG |  | 214209 |  |
 | 151.242.30.113 | 4 | 1783299928 | 1797616937 | AS | AE |  | 214209 |  |
 | 94.249.178.227 | 4 | 1794247323 | 1797616929 | EU | DE |  | 215365 | www.cloudwaddie.com |
 | 198.167.206.193 | 4 | 1704542893 | 1797616894 | EU | SE |  | 39287 | c6a7cec1.vpn.njalla.net |
 | 198.167.206.178 | 4 | 1700220303 | 1797616894 | EU | SE |  | 39287 | c6a7ceb2.vpn.njalla.net |
-| 2001:5a8:601:17::1a:314a | 6 | 1797516083 | 1797530603 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::1a:314a | 6 | 1797516083 | 1797530603 | NA | US | Oakland | 46375 |  |
 | 185.225.69.214 | 4 | 1786212105 | 1797530540 | EU | HU | Budapest | 41075 |  |
 | 50.233.233.250 | 4 | 1796407385 | 1797530539 | NA | US | Columbia | 7922 |  |
 | 198.167.206.236 | 4 | 1708517054 | 1797530503 | EU | SE |  | 39287 | c6a7ceec.vpn.njalla.net |
@@ -2574,7 +2574,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 51.15.18.73 | 4 | 1775257447 | 1797444200 | EU | NL | Haarlem | 12876 | 51-15-18-73.rev.poneytelecom.eu |
 | 37.221.208.71 | 4 | 1740207794 | 1797444158 | EU | HU |  | 41075 | torexitspeakfreely.com |
 | 50.233.233.251 | 4 | 1796407541 | 1797357914 | NA | US | Columbia | 7922 |  |
-| 2001:5a8:601:17::19:cabc | 6 | 1797184990 | 1797357798 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::19:cabc | 6 | 1797184990 | 1797357798 | NA | US | Oakland | 46375 |  |
 | 216.9.225.157 | 4 | 1767182589 | 1797357738 | NA | US |  | 44382 | static-216-9-225-157.whitelabelservices.us |
 | 45.63.59.217 | 4 | 1793124724 | 1797357724 | NA | US | Los Angeles | 20473 |  |
 | 198.167.206.253 | 4 | 1705853741 | 1797357705 | EU | SE |  | 39287 | c6a7cefd.vpn.njalla.net |
@@ -2629,7 +2629,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 205.185.118.246 | 4 | 1797170193 | 1797170193 | NA | US | Las Vegas | 53667 | tor-exit |
 | 2a13:fd40:1:2::686 | 6 | 1797098682 | 1797098682 | EU | DE |  | 216188 |  |
 | 2602:f6f6:2:8b42::1 | 6 | 1791914795 | 1797098622 | NA | US |  | 27284 |  |
-| 2001:5a8:601:17::19:60db | 6 | 1796839381 | 1797098587 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::19:60db | 6 | 1796839381 | 1797098587 | NA | US | Oakland | 46375 |  |
 | 46.105.20.238 | 4 | 1780610608 | 1797098534 | EU | FR |  | 16276 | vps-d897c6cd.vps.ovh.net |
 | 82.47.188.14 | 4 | 1796234531 | 1797098532 | EU | NL | Amsterdam | 57043 |  |
 | 150.40.126.181 | 4 | 1794160931 | 1797098521 | EU | RS | Belgrade | 211619 | rs.tor-exit.org |
@@ -2662,7 +2662,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 198.167.206.213 | 4 | 1751302917 | 1796839296 | EU | SE |  | 39287 | c6a7ced5.vpn.njalla.net |
 | 147.90.234.167 | 4 | 1782270103 | 1796839277 | NA | US | New York | 27284 |  |
 | 86.107.168.59 | 4 | 1795716125 | 1796753105 | NA | CA | Montreal | 26832 | 59.168.107.86.mtl1.servers.guru |
-| 2001:5a8:601:17::19:37ae | 6 | 1796752986 | 1796752986 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::19:37ae | 6 | 1796752986 | 1796752986 | NA | US | Oakland | 46375 |  |
 | 185.170.114.25 | 4 | 1698438005 | 1796752941 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---10.artikel5ev.de |
 | 50.47.100.64 | 4 | 1796321088 | 1796752939 | NA | US | Lynnwood | 20055 | 50-47-100-64.evrt.wa.ptr.ziplyfiber.com |
 | 51.89.165.5 | 4 | 1704680878 | 1796667362 | EU | GB | London | 16276 | vps-70bb6f92.vps.ovh.net |
@@ -2671,10 +2671,10 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a03:4000:1b:1343:8ba:b2ff:fe3c:8628 | 6 | 1795716241 | 1796667327 | EU | DE | Nuremberg | 197540 |  |
 | 2a03:4000:15:928:dead:beef:ca1f:1337 | 6 | 1698438302 | 1796667327 | EU | DE | Nuremberg | 197540 | this-is-a-tor-node---10.artikel5ev.de |
 | 2602:f6f6:2:597e::1 | 6 | 1782270168 | 1796667291 | NA | US |  | 27284 | r179.e-mails.microsoft.com |
-| 2001:5a8:601:17::19:249d | 6 | 1796667257 | 1796667257 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::19:249d | 6 | 1796667257 | 1796667257 | NA | US | Oakland | 46375 |  |
 | 135.125.233.127 | 4 | 1704679314 | 1796667221 | EU | DE | Limburg an der Lahn | 16276 | vps-69130620.vps.ovh.net |
 | 198.167.206.235 | 4 | 1700654714 | 1796667173 | EU | SE |  | 39287 | c6a7ceeb.vpn.njalla.net |
-| 2001:5a8:601:17::16:8654 | 6 | 1795025625 | 1796580237 | NA | US | Richmond | 46375 |  |
+| 2001:5a8:601:17::16:8654 | 6 | 1795025625 | 1796580237 | NA | US | Oakland | 46375 |  |
 | 193.32.162.86 | 4 | 1777870945 | 1796580235 | EU | RO |  | 47890 |  |
 | 137.220.120.168 | 4 | 1794939114 | 1796580179 | EU | GB | Manchester | 56478 | 137.220.120.168.bcube.co.uk |
 | 162.208.125.10 | 4 | 1794421712 | 1796580176 | NA | US |  | 400587 | 162.208.125.10.static.ryamer.net |

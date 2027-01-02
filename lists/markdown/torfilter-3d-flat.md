@@ -4,7 +4,7 @@ Last seen within 72 hours
 
 Count : 2426
 
-Generated: 2027-01-02T06:00:06.726Z
+Generated: 2027-01-02T07:00:08.151Z
 
 Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes within the last 72 hours. Use at your own risk, This is NOT a abuse feed, This feed is made for sitemasters to detect traffic from tor nodes, this is the only purpose of this feed
 
@@ -79,7 +79,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 84.239.46.144 | 4 | 1698437938 | 1798826708 | EU | RO |  | 201308 |  |
 | 84.19.182.20 | 4 | 1698492505 | 1798826708 | EU | DE |  | 31103 | km21001-02.keymachine.de |
 | 84.16.224.227 | 4 | 1700026403 | 1798826708 | EU | DE |  | 28753 |  |
-| 82.71.108.163 | 4 | 1788026665 | 1798826708 | EU | GB | Norwich | 13037 | tor-exit.cellarnet.co.uk |
+| 82.71.108.163 | 4 | 1788026665 | 1798826708 | EU | GB | Uxbridge | 13037 | tor-exit.cellarnet.co.uk |
 | 82.47.1.157 | 4 | 1797962718 | 1798826708 | EU | FR | Paris | 50049 |  |
 | 82.39.155.191 | 4 | 1794679922 | 1798826707 | EU | SE | Kista | 207295 | 82.39.155.191.se.akhtar.tech |
 | 82.221.139.190 | 4 | 1698438009 | 1798826707 | EU | IS |  | 50613 | tor-and-gnunet-readme.ageinghacker.net |
@@ -106,7 +106,7 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 77.48.28.204 | 4 | 1698437945 | 1798826706 | EU | CZ | Brno | 16019 | 204.28.48.77.finalhosting.cz |
 | 77.48.28.193 | 4 | 1698438003 | 1798826706 | EU | CZ | Brno | 16019 | 193.28.48.77.finalhosting.cz |
 | 74.208.77.132 | 4 | 1762301038 | 1798826706 | NA | US |  | 8560 | pikamon.net |
-| 69.163.77.166 | 4 | 1770613480 | 1798826706 | NA | US | Santaquin | 36103 | tor-relay-1.toodenwable.net |
+| 69.163.77.166 | 4 | 1770613480 | 1798826706 | NA | US | Pleasant Grove | 36103 | tor-relay-1.toodenwable.net |
 | 69.12.83.6 | 4 | 1783281907 | 1798826706 | NA | US |  | 36352 |  |
 | 69.12.83.3 | 4 | 1782835422 | 1798826705 | NA | US |  | 36352 |  |
 | 69.12.83.253 | 4 | 1795025580 | 1798826705 | NA | US |  | 36352 |  |
@@ -365,21 +365,21 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 2a0c:5700:3133:507:9e7b:4fff:fe4d:4813 | 6 | 1766207036 | 1798826687 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:5700:dc2:111:f21f:afff:fecf:d183 | 6 | 1785780236 | 1798826686 | EU | SE | Stockholm | 30893 |  |
 | 2a0c:4d00:2:8::2 | 6 | 1757854999 | 1798826686 | AF | SC |  | 211720 | onion.xor.sc |
-| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1798826686 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
-| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1798826685 | EU | DE |  | 60729 |  |
+| 2a0b:f4c2:4::110 | 6 | 1706118588 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::109 | 6 | 1706118586 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::108 | 6 | 1706118586 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::107 | 6 | 1706118585 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::106 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::105 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::104 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::103 | 6 | 1706118578 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::102 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::101 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::100 | 6 | 1706118577 | 1798826686 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::99 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::98 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::97 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
+| 2a0b:f4c2:4::96 | 6 | 1706118577 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 |  |
 | 2a0b:f4c2:2::63 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-63.for-privacy.net |
 | 2a0b:f4c2:2::62 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-62.for-privacy.net |
 | 2a0b:f4c2:2::61 | 6 | 1698438318 | 1798826685 | EU | DE | Birken-Honigsessen | 60729 | tor-exit-61.for-privacy.net |
@@ -1979,9 +1979,9 @@ Those IPs are not guaranteed to be tor nodes, but they were seen as tor nodes wi
 | 185.181.61.203 | 4 | 1766142018 | 1798826568 | EU | NO | Sandefjord | 56655 |  |
 | 185.181.60.204 | 4 | 1766070034 | 1798826568 | EU | NO | Sandefjord | 56655 |  |
 | 185.165.171.84 | 4 | 1698437990 | 1798826568 | EU | IS |  | 200651 |  |
-| 185.154.110.17 | 4 | 1698437996 | 1798826568 | EU | SE |  | 49770 | static-17-110-154-185.internetport.com |
-| 185.154.110.16 | 4 | 1780005729 | 1798826568 | EU | SE |  | 49770 | deb12om10tbbw |
-| 185.154.110.142 | 4 | 1698437992 | 1798826568 | EU | SE |  | 49770 | fearwakes.com |
+| 185.154.110.17 | 4 | 1698437996 | 1798826568 | EU | SE | Stockholm | 49770 | static-17-110-154-185.internetport.com |
+| 185.154.110.16 | 4 | 1780005729 | 1798826568 | EU | SE | Stockholm | 49770 | deb12om10tbbw |
+| 185.154.110.142 | 4 | 1698437992 | 1798826568 | EU | SE | Stockholm | 49770 | fearwakes.com |
 | 185.150.28.13 | 4 | 1739444503 | 1798826568 | EU | CH |  | 59891 |  |
 | 185.132.53.58 | 4 | 1769695340 | 1798826568 | EU | DE |  | 211507 | lain.185.132.53.58.aluy.net |
 | 185.132.53.47 | 4 | 1734058909 | 1798826568 | EU | DE |  | 211507 |  |
